@@ -7,3 +7,5 @@ __pycache__/
 cache/
 .env.*.bak
 .idea/
+# blind key: keep out of git until the hand check is labelled
+annotation/hand_check_key.csv

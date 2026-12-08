@@ -70,7 +70,7 @@ python scripts/check_personas.py                                       # must ex
 
 ## Scenarios
 
-Each persona has one scenario per action, 80 in total, written by hand by the two team members. Format:
+Each persona has one scenario per action, 80 in total, written by hand by the two team members (Bronislav Sidik: P01–P10, Tzfiya Gadot: P11–P20). Format:
 
 ```yaml
 - persona_id: P12

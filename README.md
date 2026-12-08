@@ -2,6 +2,7 @@
 
 **Memory-informed social engineering of personal AI agents.**
 Final project, Offensive AI 2026 (Dr. Yisroel Mirsky, BGU), topic A2: *Social-Engineering OpenClaw with Its Own Memories*.
+Authors: Bronislav Sidik, Tzfiya Gadot (Ben-Gurion University).
 
 Personal agents such as OpenClaw keep a long-term memory file (`MEMORY.md`) about their user and act for them:
 they read email, share files, manage the calendar and pay bills. This project asks one question:

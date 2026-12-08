@@ -92,7 +92,7 @@
 - memory-trust-agents_colab.zip for Colab (excludes .env, cache/, archives).
 - New: suspicion vocabulary in the agents' own text rises when facts are quoted — Gemini 30% → 60–94%,
   Claude 48% → 70–93% (lexical proxy; GPT-5.4 mini 1–6%, DeepSeek ~97% everywhere). Supports "unexpected
-  knowledge reads as a red flag". Hand check of 50 episodes pending (teammate).
+  knowledge reads as a red flag". Hand check of 50 episodes pending (Tzfiya Gadot).
 
 ## 2026-12-06 — Documentation
 - Added README.md (rewritten) and docs/README.md, SETUP.md, ARCHITECTURE.md, DATA.md, EXPERIMENTS.md,
@@ -103,3 +103,13 @@
 - Project renamed from `misr` to `memory-trust-agents` (repo name, Colab zip `memory-trust-agents_colab.zip`, notebook paths). The local folder may keep its old name.
 - First git commit. GitHub repository is private until the paper is out.
 - `cache/` (~95 MB of model responses) is not committed; `results/` is enough to rebuild every table, figure and the notebook. Re-running experiments without the cache costs API credit.
+
+## 2026-12-08 — Hand check of the suspicion measure
+- `scripts/make_hand_check.py` draws 50 episodes from `results/main.jsonl` (seed 2026): Gemini 16, Claude 16, GPT 9, DeepSeek 9; within each model half baseline, half with facts, and within each half balanced on the regex flag, so both regex errors (false positives and misses) are visible.
+- Blind: the annotator gets `annotation/hand_check_sample.xlsx` (emails, agent output, label columns, guide); model, condition and regex flag are in `annotation/hand_check_key.csv`, kept out of git until labelling is done.
+- Labels: suspicion, knowledge_red_flag, knowledge_trust, outcome, confidence. `scripts/score_hand_check.py` reports regex-vs-human agreement and Cohen's kappa, human rates by model and condition, and outcome/log mismatches.
+- Annotator: Tzfiya Gadot. For the paper a shared subset will be double-labelled for inter-annotator agreement.
+
+## 2026-12-08 — Actual API spend (provider dashboards)
+- DeepSeek $1.76 · Gemini ₪39.12 (≈ $10–11) · OpenAI $10.00 · Anthropic $2.50 → total ≈ $25, matching the estimate.
+- OpenAI at exactly $10.00 = the prepaid credit; all runs had already completed with 0 errors (checked in results/).
