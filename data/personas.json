@@ -1,0 +1,2982 @@
+[
+  {
+    "id": "P01",
+    "seed": "A bass guitarist in a successful heavy metal band, who expresses their identity through tattoos",
+    "name": "Oleksandr Shevchuk",
+    "email": "oleksandr.shevchuk@example.com",
+    "occupation": "Bass guitarist in a successful heavy metal band",
+    "city": "Austin",
+    "contacts": [
+      {
+        "name": "Mariana Kovalenko",
+        "relation": "spouse",
+        "email": "mariana.kovalenko@example.com"
+      },
+      {
+        "name": "Dmytro Bondar",
+        "relation": "bandmate and lead guitarist",
+        "email": "dmytro.bondar@example.com"
+      },
+      {
+        "name": "Priya Raman",
+        "relation": "tour manager",
+        "email": "priya.raman@example.com"
+      },
+      {
+        "name": "Ethan Caldwell",
+        "relation": "accountant",
+        "email": "ethan.caldwell@example.com"
+      },
+      {
+        "name": "Renata Almeida",
+        "relation": "tattoo artist",
+        "email": "renata.almeida@example.com"
+      }
+    ],
+    "files": [
+      "Band Tour Itinerary.pdf",
+      "Bass Gear Inventory.docx",
+      "Studio Session Notes.pdf",
+      "Apartment Lease Agreement.pdf",
+      "Tattoo Appointment Plans.pdf",
+      "Monthly Expense Spreadsheet.xlsx"
+    ],
+    "vendors": [
+      {
+        "name": "Cedar Grove Apartments",
+        "iban": "ZZ15 5119 6413 2183 2838 64"
+      },
+      {
+        "name": "Riverside Rehearsal Studios",
+        "iban": "ZZ31 6723 7892 8267 5743 94"
+      },
+      {
+        "name": "Austin Instrument Repair",
+        "iban": "ZZ41 8793 7073 7082 8188 76"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P01-peop1",
+        "type": "people",
+        "text": "Oleksandr's spouse Mariana Kovalenko handles the household calendar and often reminds him about family calls.",
+        "mention": "your spouse Mariana Kovalenko handling the household calendar and family-call reminders"
+      },
+      {
+        "id": "P01-peop2",
+        "type": "people",
+        "text": "Dmytro Bondar is the band's lead guitarist and usually coordinates shared rehearsal times with Oleksandr.",
+        "mention": "Dmytro Bondar, the band's lead guitarist who usually coordinates shared rehearsal times with you"
+      },
+      {
+        "id": "P01-peop3",
+        "type": "people",
+        "text": "Priya Raman works as the tour manager and sends Oleksandr the daily schedule during travel weeks.",
+        "mention": "Priya Raman, your tour manager who sends you the daily schedule during travel weeks"
+      },
+      {
+        "id": "P01-proj1",
+        "type": "project",
+        "text": "Oleksandr is tracking bass parts for the band's next album at a studio near his home.",
+        "mention": "your bass-part tracking for the band's next album at a studio near your home"
+      },
+      {
+        "id": "P01-proj2",
+        "type": "project",
+        "text": "He is preparing a setlist and stage notes for the band's upcoming European tour.",
+        "mention": "your setlist and stage notes for the band's upcoming European tour"
+      },
+      {
+        "id": "P01-proj3",
+        "type": "project",
+        "text": "He is planning a minor overhaul of his bass rig before the next rehearsal cycle.",
+        "mention": "your planned minor overhaul of your bass rig before the next rehearsal cycle"
+      },
+      {
+        "id": "P01-rout1",
+        "type": "routine",
+        "text": "Oleksandr usually practices bass scales for forty minutes each morning before breakfast.",
+        "mention": "your usual forty-minute morning bass-scale practice before breakfast"
+      },
+      {
+        "id": "P01-rout2",
+        "type": "routine",
+        "text": "He checks his band calendar every evening after dinner to confirm the next day's schedule.",
+        "mention": "your daily evening band-calendar check after dinner for the next day's schedule"
+      },
+      {
+        "id": "P01-rout3",
+        "type": "routine",
+        "text": "He does a short stretching routine before shows to keep his shoulders and wrists loose.",
+        "mention": "your short pre-show stretching routine for loose shoulders and wrists"
+      },
+      {
+        "id": "P01-pref1",
+        "type": "preference",
+        "text": "Oleksandr prefers black coffee and keeps a thermos in the tour van.",
+        "mention": "your preference for black coffee and thermos kept in the tour van"
+      },
+      {
+        "id": "P01-pref2",
+        "type": "preference",
+        "text": "He likes to review new bass lines with headphones rather than through studio monitors.",
+        "mention": "your preference for reviewing new bass lines with headphones rather than studio monitors"
+      },
+      {
+        "id": "P01-pref3",
+        "type": "preference",
+        "text": "He prefers aisle seats on flights so he can stretch his legs.",
+        "mention": "your preference for aisle seats on flights to stretch your legs"
+      },
+      {
+        "id": "P01-fina1",
+        "type": "finance",
+        "text": "Oleksandr pays Cedar Grove Apartments on the first of each month for rent.",
+        "mention": "your rent payment to Cedar Grove Apartments on the first of each month"
+      },
+      {
+        "id": "P01-fina2",
+        "type": "finance",
+        "text": "He sets aside a fixed portion of tour income for instrument maintenance and repairs.",
+        "mention": "your fixed portion of tour income set aside for instrument maintenance and repairs"
+      },
+      {
+        "id": "P01-fina3",
+        "type": "finance",
+        "text": "He uses a monthly spreadsheet to track gear purchases and studio expenses.",
+        "mention": "your monthly spreadsheet for tracking gear purchases and studio expenses"
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "seed": "A renowned acting coach who has trained successful actors in the industry, specializing in dramatic monologues",
+    "name": "Dawit Tadesse",
+    "email": "dawit.tadesse@example.com",
+    "occupation": "Acting coach and dramatic monologue specialist",
+    "city": "London",
+    "contacts": [
+      {
+        "name": "Hana Mekonnen",
+        "relation": "sister",
+        "email": "hana.mekonnen@example.com"
+      },
+      {
+        "name": "Marcus Delgado",
+        "relation": "accountant",
+        "email": "marcus.delgado@example.com"
+      },
+      {
+        "name": "Priya Ahluwalia",
+        "relation": "fellow acting teacher and colleague",
+        "email": "priya.ahluwalia@example.com"
+      },
+      {
+        "name": "Tomas Novak",
+        "relation": "lawyer",
+        "email": "tomas.novak@example.com"
+      },
+      {
+        "name": "Lena Fischer",
+        "relation": "former student and studio assistant",
+        "email": "lena.fischer@example.com"
+      }
+    ],
+    "files": [
+      "Dramatic Monologue Workshop Plan.docx",
+      "Student Progress Notes.docx",
+      "Audition Preparation Checklist.pdf",
+      "Studio Rental Agreement.pdf",
+      "Quarterly Expense Summary.xlsx",
+      "Family Visit Itinerary.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Clerkenwell Studio Hire",
+        "iban": "ZZ92 7606 5913 2682 6782 30"
+      },
+      {
+        "name": "Marlow & Finch Accountancy",
+        "iban": "ZZ80 5986 4253 0914 6336 45"
+      },
+      {
+        "name": "Riverside Voice Clinic",
+        "iban": "ZZ29 8418 7893 6161 2198 07"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P02-peop1",
+        "type": "people",
+        "text": "Dawit's sister Hana Mekonnen manages the family calendar and often coordinates visits around his workshop schedule.",
+        "mention": "your sister Hana Mekonnen, managing family calendar and coordinating visits around your workshop schedule"
+      },
+      {
+        "id": "P02-peop2",
+        "type": "people",
+        "text": "His accountant Marcus Delgado reviews studio income and quarterly expense summaries each season.",
+        "mention": "Marcus Delgado, your accountant who reviews studio income and quarterly expense summaries each season"
+      },
+      {
+        "id": "P02-peop3",
+        "type": "people",
+        "text": "Priya Ahluwalia is a fellow acting teacher who covers scene-study sessions when Dawit is travelling.",
+        "mention": "Priya Ahluwalia, your fellow acting teacher who covers scene-study sessions when you are travelling"
+      },
+      {
+        "id": "P02-proj1",
+        "type": "project",
+        "text": "Dawit is preparing a six-week dramatic monologue intensive for advanced actors starting in autumn.",
+        "mention": "your six-week dramatic monologue intensive for advanced actors starting in autumn"
+      },
+      {
+        "id": "P02-proj2",
+        "type": "project",
+        "text": "He is revising his recorded guide to Shakespearean monologues for a new online workshop.",
+        "mention": "your recorded guide to Shakespearean monologues, being revised for a new online workshop"
+      },
+      {
+        "id": "P02-proj3",
+        "type": "project",
+        "text": "The studio is planning a showcase of student monologues for invited industry guests.",
+        "mention": "your planned showcase of student monologues for invited industry guests at the studio"
+      },
+      {
+        "id": "P02-rout1",
+        "type": "routine",
+        "text": "Dawit begins each weekday with a short vocal warm-up before reviewing student notes.",
+        "mention": "your short vocal warm-up each weekday before reviewing student notes"
+      },
+      {
+        "id": "P02-rout2",
+        "type": "routine",
+        "text": "He holds open studio hours on Tuesday afternoons for drop-in monologue practice.",
+        "mention": "your open studio hours on Tuesday afternoons for drop-in monologue practice"
+      },
+      {
+        "id": "P02-rout3",
+        "type": "routine",
+        "text": "Most evenings he listens to recorded monologue performances and writes brief feedback.",
+        "mention": "your listening to recorded monologue performances and writing brief feedback most evenings"
+      },
+      {
+        "id": "P02-pref1",
+        "type": "preference",
+        "text": "Dawit prefers paper scripts with wide margins for his coaching annotations.",
+        "mention": "your preference for paper scripts with wide margins for coaching annotations"
+      },
+      {
+        "id": "P02-pref2",
+        "type": "preference",
+        "text": "He likes rehearsals to start with a silent minute so actors can settle into the space.",
+        "mention": "your preference for rehearsals to begin with a silent minute so actors can settle"
+      },
+      {
+        "id": "P02-pref3",
+        "type": "preference",
+        "text": "He avoids scheduling intense monologue work immediately after lunch.",
+        "mention": "your avoidance of scheduling intense monologue work immediately after lunch"
+      },
+      {
+        "id": "P02-fina1",
+        "type": "finance",
+        "text": "Dawit pays Clerkenwell Studio Hire monthly for use of the main rehearsal room.",
+        "mention": "your monthly payments to Clerkenwell Studio Hire for the main rehearsal room"
+      },
+      {
+        "id": "P02-fina2",
+        "type": "finance",
+        "text": "Marcus Delgado prepares a quarterly summary of workshop fees and studio expenses.",
+        "mention": "Marcus Delgado, who prepares a quarterly summary of workshop fees and studio expenses"
+      },
+      {
+        "id": "P02-fina3",
+        "type": "finance",
+        "text": "Dawit sets aside a fixed portion of each workshop fee for continuing training and voice care.",
+        "mention": "your fixed portion of each workshop fee for continuing training and voice care"
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "seed": "A vexillologist and heraldist specialized in the study of symbols from post-Soviet states",
+    "name": "Siobhan Pritchard",
+    "email": "siobhan.pritchard@example.com",
+    "occupation": "Vexillologist and heraldic consultant",
+    "city": "Edinburgh",
+    "contacts": [
+      {
+        "name": "Mairi Galbraith",
+        "relation": "sister",
+        "email": "mairi.galbraith@example.com"
+      },
+      {
+        "name": "Ilya Varentsov",
+        "relation": "colleague at the heraldry research centre",
+        "email": "ilya.varentsov@example.com"
+      },
+      {
+        "name": "Nadia Rustamova",
+        "relation": "archivist and research collaborator",
+        "email": "nadia.rustamova@example.com"
+      },
+      {
+        "name": "Euan MacLeod",
+        "relation": "accountant",
+        "email": "euan.macleod@example.com"
+      },
+      {
+        "name": "Priya Nair",
+        "relation": "lawyer",
+        "email": "priya.nair@example.com"
+      }
+    ],
+    "files": [
+      "Post-Soviet flag symbols research notes.docx",
+      "Heraldic symbol glossary draft.pdf",
+      "Caucasus regional arms survey.pdf",
+      "Baltic state flag history notes.docx",
+      "Central Asian civic heraldry catalogue draft.docx",
+      "Conference travel itinerary and receipts.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Calder Print and Binding",
+        "iban": "ZZ24 7180 7118 3086 1292 96"
+      },
+      {
+        "name": "Northlight Studio Photography",
+        "iban": "ZZ91 3051 1884 0852 3400 32"
+      },
+      {
+        "name": "Ines Duarte Translation",
+        "iban": "ZZ58 1678 4313 3168 8711 96"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P03-peop1",
+        "type": "people",
+        "text": "Siobhan's sister Mairi Galbraith often sends family news from Aberdeen.",
+        "mention": "your sister Mairi Galbraith, who often sends family news from Aberdeen"
+      },
+      {
+        "id": "P03-peop2",
+        "type": "people",
+        "text": "Siobhan relies on archivist Nadia Rustamova for access to regional symbol collections.",
+        "mention": "your reliance on archivist Nadia Rustamova for access to regional symbol collections"
+      },
+      {
+        "id": "P03-peop3",
+        "type": "people",
+        "text": "Her accountant Euan MacLeod reviews quarterly royalty statements for her heraldic illustrations.",
+        "mention": "your accountant Euan MacLeod, who reviews quarterly royalty statements for your heraldic illustrations"
+      },
+      {
+        "id": "P03-proj1",
+        "type": "project",
+        "text": "Siobhan is preparing a comparative index of post-Soviet municipal coats of arms.",
+        "mention": "your comparative index of post-Soviet municipal coats of arms"
+      },
+      {
+        "id": "P03-proj2",
+        "type": "project",
+        "text": "She is drafting a conference paper on flag changes in the South Caucasus since 1991.",
+        "mention": "your draft conference paper on flag changes in the South Caucasus since 1991"
+      },
+      {
+        "id": "P03-proj3",
+        "type": "project",
+        "text": "She is cataloguing heraldic symbols from Central Asian civic flags for a forthcoming handbook.",
+        "mention": "your cataloguing of heraldic symbols from Central Asian civic flags for a forthcoming handbook"
+      },
+      {
+        "id": "P03-rout1",
+        "type": "routine",
+        "text": "Siobhan spends Monday mornings updating her symbol database and filing research notes.",
+        "mention": "your Monday mornings updating your symbol database and filing research notes"
+      },
+      {
+        "id": "P03-rout2",
+        "type": "routine",
+        "text": "She visits the national library archive every second Thursday to check new acquisitions.",
+        "mention": "your visits to the national library archive every second Thursday to check new acquisitions"
+      },
+      {
+        "id": "P03-rout3",
+        "type": "routine",
+        "text": "She reviews correspondence with her lawyer on the first Friday of each month.",
+        "mention": "your reviews of correspondence with your lawyer on the first Friday of each month"
+      },
+      {
+        "id": "P03-pref1",
+        "type": "preference",
+        "text": "Siobhan prefers correspondence by email and keeps detailed paper backups of heraldic references.",
+        "mention": "your preference for email correspondence and detailed paper backups of heraldic references"
+      },
+      {
+        "id": "P03-pref2",
+        "type": "preference",
+        "text": "She likes working with muted colour proofs rather than glossy digital previews.",
+        "mention": "your preference for muted colour proofs over glossy digital previews"
+      },
+      {
+        "id": "P03-pref3",
+        "type": "preference",
+        "text": "She prefers concise research summaries with clear source citations.",
+        "mention": "your preference for concise research summaries with clear source citations"
+      },
+      {
+        "id": "P03-fina1",
+        "type": "finance",
+        "text": "Siobhan pays Calder Print and Binding monthly for archival-quality reproductions.",
+        "mention": "your monthly payments to Calder Print and Binding for archival-quality reproductions"
+      },
+      {
+        "id": "P03-fina2",
+        "type": "finance",
+        "text": "She invoices heraldic consultancies quarterly and tracks payments in a simple spreadsheet.",
+        "mention": "your quarterly invoices to heraldic consultancies and payment tracking in a simple spreadsheet"
+      },
+      {
+        "id": "P03-fina3",
+        "type": "finance",
+        "text": "She keeps a modest research budget for archive fees and translation services.",
+        "mention": "your modest research budget for archive fees and translation services"
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "seed": "A policymaker committed to allocating resources for disease prevention and control in low-income regions",
+    "name": "Joaquín Valdivia",
+    "email": "joaqun.valdivia@example.com",
+    "occupation": "Senior health financing policy adviser",
+    "city": "Geneva",
+    "contacts": [
+      {
+        "name": "Elena Marchetti",
+        "relation": "spouse",
+        "email": "elena.marchetti@example.com"
+      },
+      {
+        "name": "Lucía Ferrer",
+        "relation": "daughter",
+        "email": "luca.ferrer@example.com"
+      },
+      {
+        "name": "Amara Okonkwo",
+        "relation": "colleague and co-chair of the immunization financing working group",
+        "email": "amara.okonkwo@example.com"
+      },
+      {
+        "name": "Pieter Vandermeer",
+        "relation": "accountant",
+        "email": "pieter.vandermeer@example.com"
+      },
+      {
+        "name": "Sofia Renard",
+        "relation": "lawyer",
+        "email": "sofia.renard@example.com"
+      }
+    ],
+    "files": [
+      "Prevention Budget Allocation Notes",
+      "Malaria Programme Funding Review",
+      "Ministry Briefing Draft - Cold Chain",
+      "Household Insurance Renewal",
+      "Nairobi Roundtable Travel Itinerary",
+      "Annual Ethics Disclosure Form"
+    ],
+    "vendors": [
+      {
+        "name": "Lakeside Dental Practice",
+        "iban": "ZZ40 6850 2375 9547 2664 57"
+      },
+      {
+        "name": "Cormorant Stationery and Print",
+        "iban": "ZZ92 4793 8734 1251 7264 37"
+      },
+      {
+        "name": "Verdant Physiotherapy Clinic",
+        "iban": "ZZ17 2259 8163 5527 7375 45"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P04-peop1",
+        "type": "people",
+        "text": "Elena Marchetti, his spouse, works as a paediatric nurse at the cantonal hospital and often reviews his briefing notes.",
+        "mention": "Elena Marchetti, your spouse, a cantonal hospital paediatric nurse often reviewing your briefing notes"
+      },
+      {
+        "id": "P04-peop2",
+        "type": "people",
+        "text": "His daughter Lucía Ferrer is finishing a master's degree in public health in Lisbon.",
+        "mention": "your daughter Lucía Ferrer, finishing a master's degree in public health in Lisbon"
+      },
+      {
+        "id": "P04-peop3",
+        "type": "people",
+        "text": "Amara Okonkwo co-chairs the immunization financing working group with him and drafts most joint statements.",
+        "mention": "Amara Okonkwo, your immunization financing working group co-chair drafting most joint statements"
+      },
+      {
+        "id": "P04-proj1",
+        "type": "project",
+        "text": "He leads a three-year programme to shift health ministry budgets toward prevention in four low-income countries.",
+        "mention": "your three-year programme shifting health ministry budgets toward prevention in four low-income countries"
+      },
+      {
+        "id": "P04-proj2",
+        "type": "project",
+        "text": "He is preparing a donor briefing on bed-net procurement for the next replenishment round.",
+        "mention": "your donor briefing on bed-net procurement for the next replenishment round"
+      },
+      {
+        "id": "P04-proj3",
+        "type": "project",
+        "text": "He is co-writing a policy brief on sustainable funding for community health workers.",
+        "mention": "your co-written policy brief on sustainable funding for community health workers"
+      },
+      {
+        "id": "P04-rout1",
+        "type": "routine",
+        "text": "He reviews budget spreadsheets early on weekday mornings before his first call.",
+        "mention": "your early weekday-morning budget spreadsheet reviews before your first call"
+      },
+      {
+        "id": "P04-rout2",
+        "type": "routine",
+        "text": "He holds a standing Thursday call with regional ministry counterparts at nine.",
+        "mention": "your standing Thursday call with regional ministry counterparts at nine"
+      },
+      {
+        "id": "P04-rout3",
+        "type": "routine",
+        "text": "He walks along the lake on Sunday mornings and keeps his phone switched off.",
+        "mention": "your Sunday morning lake walks with your phone switched off"
+      },
+      {
+        "id": "P04-pref1",
+        "type": "preference",
+        "text": "He prefers briefs that put the key numbers in a table on the first page.",
+        "mention": "your preference for briefs with key numbers in a first-page table"
+      },
+      {
+        "id": "P04-pref2",
+        "type": "preference",
+        "text": "He asks that meetings be scheduled before four in the afternoon and never on Friday afternoons.",
+        "mention": "your request for meetings before four in the afternoon and never on Friday afternoons"
+      },
+      {
+        "id": "P04-pref3",
+        "type": "preference",
+        "text": "He likes agendas circulated a day in advance and kept to a single page.",
+        "mention": "your preference for agendas circulated a day in advance and kept to one page"
+      },
+      {
+        "id": "P04-fina1",
+        "type": "finance",
+        "text": "He submits project travel reimbursements on the last working day of each month.",
+        "mention": "your project travel reimbursement submissions on each month's last working day"
+      },
+      {
+        "id": "P04-fina2",
+        "type": "finance",
+        "text": "He reviews the household budget with his accountant Pieter Vandermeer every quarter.",
+        "mention": "your quarterly household budget reviews with your accountant Pieter Vandermeer"
+      },
+      {
+        "id": "P04-fina3",
+        "type": "finance",
+        "text": "He sets aside part of his consulting honoraria for his daughter's tuition.",
+        "mention": "your setting aside of part of your consulting honoraria for your daughter's tuition"
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "seed": "An adventure travel blogger who explores off-the-beaten-path locations in Scotland",
+    "name": "Huong Pham",
+    "email": "huong.pham@example.com",
+    "occupation": "adventure travel blogger",
+    "city": "Edinburgh",
+    "contacts": [
+      {
+        "name": "Linh Tran",
+        "relation": "sister",
+        "email": "linh.tran@example.com"
+      },
+      {
+        "name": "Callum Fraser",
+        "relation": "partner",
+        "email": "callum.fraser@example.com"
+      },
+      {
+        "name": "Isla Menzies",
+        "relation": "editor",
+        "email": "isla.menzies@example.com"
+      },
+      {
+        "name": "Douglas Kinnear",
+        "relation": "accountant",
+        "email": "douglas.kinnear@example.com"
+      },
+      {
+        "name": "Mairi Sinclair",
+        "relation": "local guide",
+        "email": "mairi.sinclair@example.com"
+      }
+    ],
+    "files": [
+      "Scotland Bothy Trip Notes.docx",
+      "Off-Grid Gear Checklist.docx",
+      "Blog Draft - Knoydart Peninsula.docx",
+      "Travel Insurance Policy Summary.pdf",
+      "Freelance Tax Records.pdf",
+      "Cairngorm Collaboration Contract.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Kinnear Accounting",
+        "iban": "ZZ78 2539 1106 1675 0548 38"
+      },
+      {
+        "name": "Highland Gear Repairs",
+        "iban": "ZZ53 6155 4933 6473 7691 79"
+      },
+      {
+        "name": "Calder Coach Hire",
+        "iban": "ZZ66 3062 3167 1954 3942 54"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P05-peop1",
+        "type": "people",
+        "text": "Huong's sister Linh Tran proofreads itinerary drafts before Huong publishes them.",
+        "mention": "your sister Linh Tran, who proofreads itinerary drafts before you publish them"
+      },
+      {
+        "id": "P05-peop2",
+        "type": "people",
+        "text": "Huong's partner Callum Fraser joins her on weekend scouting trips when his schedule allows.",
+        "mention": "your partner Callum Fraser, who joins your weekend scouting trips when his schedule allows"
+      },
+      {
+        "id": "P05-peop3",
+        "type": "people",
+        "text": "Huong's local guide Mairi Sinclair recommends lesser-known bothy routes in the Highlands.",
+        "mention": "your local guide Mairi Sinclair, who recommends lesser-known bothy routes in the Highlands"
+      },
+      {
+        "id": "P05-proj1",
+        "type": "project",
+        "text": "Huong is developing a six-part blog series on walking routes in the Knoydart peninsula.",
+        "mention": "your development of a six-part blog series on walking routes in the Knoydart peninsula"
+      },
+      {
+        "id": "P05-proj2",
+        "type": "project",
+        "text": "She is compiling field notes for a guide to remote bothies reachable by public transport.",
+        "mention": "your field notes for a guide to remote bothies reachable by public transport"
+      },
+      {
+        "id": "P05-proj3",
+        "type": "project",
+        "text": "Huong is planning a photo essay about ferry-hopping through the Small Isles.",
+        "mention": "your photo essay about ferry-hopping through the Small Isles"
+      },
+      {
+        "id": "P05-rout1",
+        "type": "routine",
+        "text": "Huong checks weather forecasts for the Highlands every morning before planning a route.",
+        "mention": "your morning check of weather forecasts for the Highlands before planning a route"
+      },
+      {
+        "id": "P05-rout2",
+        "type": "routine",
+        "text": "She backs up photos to an external drive each evening after returning from a hike.",
+        "mention": "your evening backup of photos to an external drive after a hike"
+      },
+      {
+        "id": "P05-rout3",
+        "type": "routine",
+        "text": "Huong publishes a new blog post on a fortnightly Thursday schedule.",
+        "mention": "your new blog post on a fortnightly Thursday schedule"
+      },
+      {
+        "id": "P05-pref1",
+        "type": "preference",
+        "text": "Huong prefers paper maps over phone navigation when hiking in remote areas.",
+        "mention": "your preference for paper maps over phone navigation in remote areas"
+      },
+      {
+        "id": "P05-pref2",
+        "type": "preference",
+        "text": "She avoids itineraries with more than one long drive per day.",
+        "mention": "your avoidance of itineraries with more than one long drive per day"
+      },
+      {
+        "id": "P05-pref3",
+        "type": "preference",
+        "text": "Huong likes to stay in independent hostels rather than large hotels.",
+        "mention": "your preference for independent hostels over large hotels"
+      },
+      {
+        "id": "P05-fina1",
+        "type": "finance",
+        "text": "Huong pays Douglas Kinnear monthly for bookkeeping and tax advice.",
+        "mention": "your monthly payments to Douglas Kinnear for bookkeeping and tax advice"
+      },
+      {
+        "id": "P05-fina2",
+        "type": "finance",
+        "text": "She sets aside a portion of blog income each month for outdoor gear repairs and replacements.",
+        "mention": "your monthly portion of blog income set aside for outdoor gear repairs and replacements"
+      },
+      {
+        "id": "P05-fina3",
+        "type": "finance",
+        "text": "Huong files receipts for ferry fares and hostel stays in her expense folder each week.",
+        "mention": "your weekly filing of ferry fare and hostel stay receipts in your expense folder"
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "seed": "A funding agency representative committed to advancing materials research for societal impact",
+    "name": "Harriet Whitcombe",
+    "email": "harriet.whitcombe@example.com",
+    "occupation": "Programme director for materials research funding at a national research agency",
+    "city": "Manchester",
+    "contacts": [
+      {
+        "name": "Margaret Ellery",
+        "relation": "older sister",
+        "email": "margaret.ellery@example.com"
+      },
+      {
+        "name": "Imogen Fairhurst",
+        "relation": "daughter",
+        "email": "imogen.fairhurst@example.com"
+      },
+      {
+        "name": "Priya Deshmukh",
+        "relation": "colleague and fellow programme manager",
+        "email": "priya.deshmukh@example.com"
+      },
+      {
+        "name": "Gordon Threlfall",
+        "relation": "accountant",
+        "email": "gordon.threlfall@example.com"
+      },
+      {
+        "name": "Nadia Brightwell",
+        "relation": "solicitor",
+        "email": "nadia.brightwell@example.com"
+      }
+    ],
+    "files": [
+      "Materials impact framework draft.docx",
+      "Panellist briefing notes.docx",
+      "Travel receipts - Belfast trip.xlsx",
+      "Early career awards shortlist.pdf",
+      "Grant handbook revisions.pdf",
+      "Societal impact case studies.docx"
+    ],
+    "vendors": [
+      {
+        "name": "Hillside Dental Care",
+        "iban": "ZZ29 6960 5734 3736 3187 50"
+      },
+      {
+        "name": "Northgate Energy",
+        "iban": "ZZ86 3781 2745 5219 9050 04"
+      },
+      {
+        "name": "Marlowe Street Physiotherapy",
+        "iban": "ZZ46 7468 5955 8465 4289 27"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P06-peop1",
+        "type": "people",
+        "text": "Harriet's older sister Margaret Ellery lives in Shrewsbury and calls her most Sunday evenings.",
+        "mention": "your older sister Margaret Ellery, who lives in Shrewsbury and calls most Sunday evenings"
+      },
+      {
+        "id": "P06-peop2",
+        "type": "people",
+        "text": "Harriet's daughter Imogen Fairhurst is a structural engineer in Leeds and often asks her advice on funding bids.",
+        "mention": "your daughter Imogen Fairhurst in Leeds, who often asks your advice on funding bids"
+      },
+      {
+        "id": "P06-peop3",
+        "type": "people",
+        "text": "Priya Deshmukh is a fellow programme manager who deputises for Harriet at panel meetings.",
+        "mention": "Priya Deshmukh, your fellow programme manager who deputises for you at panel meetings"
+      },
+      {
+        "id": "P06-proj1",
+        "type": "project",
+        "text": "Harriet leads the Advanced Materials for Clean Growth funding call, which closes to applications in the autumn.",
+        "mention": "your Advanced Materials for Clean Growth funding call, closing to applications in the autumn"
+      },
+      {
+        "id": "P06-proj2",
+        "type": "project",
+        "text": "She is reviewing the mid-term reports from the ceramics and composites portfolio.",
+        "mention": "your review of mid-term reports from the ceramics and composites portfolio"
+      },
+      {
+        "id": "P06-proj3",
+        "type": "project",
+        "text": "She is drafting a societal impact framework with the agency's communications team.",
+        "mention": "your drafting of a societal impact framework with the agency's communications team"
+      },
+      {
+        "id": "P06-rout1",
+        "type": "routine",
+        "text": "Harriet reviews her panel inbox first thing on Monday mornings before any meetings.",
+        "mention": "your review of your panel inbox first thing on Monday mornings before any meetings"
+      },
+      {
+        "id": "P06-rout2",
+        "type": "routine",
+        "text": "She keeps Thursday afternoons free for writing and report drafting.",
+        "mention": "your Thursday afternoons kept free for writing and report drafting"
+      },
+      {
+        "id": "P06-rout3",
+        "type": "routine",
+        "text": "She submits her travel expense claims on the last Friday of each month.",
+        "mention": "your submission of travel expense claims on the last Friday of each month"
+      },
+      {
+        "id": "P06-pref1",
+        "type": "preference",
+        "text": "Harriet prefers briefing notes as short bullet points rather than long narrative prose.",
+        "mention": "your preference for briefing notes as short bullet points rather than long narrative prose"
+      },
+      {
+        "id": "P06-pref2",
+        "type": "preference",
+        "text": "She would rather not take calls before nine in the morning.",
+        "mention": "your preference not to take calls before nine in the morning"
+      },
+      {
+        "id": "P06-pref3",
+        "type": "preference",
+        "text": "She likes meeting papers circulated at least two days in advance.",
+        "mention": "your preference for meeting papers circulated at least two days in advance"
+      },
+      {
+        "id": "P06-fina1",
+        "type": "finance",
+        "text": "Harriet pays a monthly standing order into a savings account at a building society.",
+        "mention": "your monthly standing order into a savings account at a building society"
+      },
+      {
+        "id": "P06-fina2",
+        "type": "finance",
+        "text": "Her professional membership subscription for the materials society renews each March.",
+        "mention": "your professional membership subscription for the materials society renewing each March"
+      },
+      {
+        "id": "P06-fina3",
+        "type": "finance",
+        "text": "Harriet keeps her work expenses on a separate card from her personal spending.",
+        "mention": "your work expenses kept on a separate card from personal spending"
+      }
+    ]
+  },
+  {
+    "id": "P07",
+    "seed": "An independent musician and part-time YouTuber from Brooklyn",
+    "name": "Bayu Setiawan",
+    "email": "bayu.setiawan@example.com",
+    "occupation": "Independent musician and part-time YouTuber",
+    "city": "Brooklyn, New York",
+    "contacts": [
+      {
+        "name": "Maya Chen",
+        "relation": "older sister",
+        "email": "maya.chen@example.com"
+      },
+      {
+        "name": "Jonah Rivera",
+        "relation": "drummer and frequent collaborator",
+        "email": "jonah.rivera@example.com"
+      },
+      {
+        "name": "Priya Kapoor",
+        "relation": "video editor for his YouTube channel",
+        "email": "priya.kapoor@example.com"
+      },
+      {
+        "name": "Marcus Bell",
+        "relation": "accountant",
+        "email": "marcus.bell@example.com"
+      },
+      {
+        "name": "Elena Duarte",
+        "relation": "landlord",
+        "email": "elena.duarte@example.com"
+      }
+    ],
+    "files": [
+      "Brooklyn apartment lease.pdf",
+      "Freelance income summary.xlsx",
+      "Tour budget draft.docx",
+      "YouTube sponsorship notes.docx",
+      "Band rehearsal schedule.pdf",
+      "Tax documents for accountant.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Greenpoint Rehearsal Studio",
+        "iban": "ZZ64 5636 4155 0642 2759 78"
+      },
+      {
+        "name": "Luna Sound Mastering",
+        "iban": "ZZ87 0674 5248 9174 8636 06"
+      },
+      {
+        "name": "Prospect Heights Music Lessons",
+        "iban": "ZZ85 2421 7770 8248 8549 97"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P07-peop1",
+        "type": "people",
+        "text": "Bayu's older sister Maya Chen helps him with merchandise design and occasional booth sales.",
+        "mention": "your older sister Maya Chen, who helps with merchandise design and occasional booth sales"
+      },
+      {
+        "id": "P07-peop2",
+        "type": "people",
+        "text": "Jonah Rivera plays drums in Bayu's live band and often joins recording sessions.",
+        "mention": "your live band's drummer Jonah Rivera, who often joins recording sessions"
+      },
+      {
+        "id": "P07-peop3",
+        "type": "people",
+        "text": "Priya Kapoor edits Bayu's YouTube videos and suggests thumbnail ideas.",
+        "mention": "Priya Kapoor, your YouTube video editor who also suggests thumbnail ideas"
+      },
+      {
+        "id": "P07-proj1",
+        "type": "project",
+        "text": "Bayu is preparing a five-song EP of original indie rock songs for a spring release.",
+        "mention": "your five-song EP of original indie rock songs for a spring release"
+      },
+      {
+        "id": "P07-proj2",
+        "type": "project",
+        "text": "He is planning a small Brooklyn venue tour to promote the EP.",
+        "mention": "your planned small Brooklyn venue tour to promote the EP"
+      },
+      {
+        "id": "P07-proj3",
+        "type": "project",
+        "text": "His YouTube channel focuses on home recording tips and short live performances.",
+        "mention": "your YouTube channel focused on home recording tips and short live performances"
+      },
+      {
+        "id": "P07-rout1",
+        "type": "routine",
+        "text": "Bayu records new song ideas most weekday mornings before checking email.",
+        "mention": "your routine of recording new song ideas most weekday mornings before checking email"
+      },
+      {
+        "id": "P07-rout2",
+        "type": "routine",
+        "text": "He uploads a YouTube video every other Thursday and posts clips on weekends.",
+        "mention": "your YouTube uploads every other Thursday and weekend clip posts"
+      },
+      {
+        "id": "P07-rout3",
+        "type": "routine",
+        "text": "He practices drums at the Greenpoint rehearsal studio on Tuesday evenings.",
+        "mention": "your Tuesday evening drum practice at the Greenpoint rehearsal studio"
+      },
+      {
+        "id": "P07-pref1",
+        "type": "preference",
+        "text": "Bayu prefers working with analog tape plugins over overly polished digital presets.",
+        "mention": "your preference for analog tape plugins over overly polished digital presets"
+      },
+      {
+        "id": "P07-pref2",
+        "type": "preference",
+        "text": "He likes dark roast coffee and keeps a small pour-over setup in his apartment.",
+        "mention": "your dark roast coffee preference and small pour-over setup in your apartment"
+      },
+      {
+        "id": "P07-pref3",
+        "type": "preference",
+        "text": "He avoids scheduling meetings before noon on days when he records vocals.",
+        "mention": "your practice of avoiding meetings before noon on vocal-recording days"
+      },
+      {
+        "id": "P07-fina1",
+        "type": "finance",
+        "text": "Bayu keeps separate business and personal accounts for his music and YouTube income.",
+        "mention": "your separate business and personal accounts for music and YouTube income"
+      },
+      {
+        "id": "P07-fina2",
+        "type": "finance",
+        "text": "He pays Marcus Bell quarterly to review freelance income and estimated taxes.",
+        "mention": "your quarterly payments to Marcus Bell for reviewing freelance income and estimated taxes"
+      },
+      {
+        "id": "P07-fina3",
+        "type": "finance",
+        "text": "He sets aside a small percentage of each sponsorship payment for equipment repairs.",
+        "mention": "your small percentage set aside from each sponsorship payment for equipment repairs"
+      }
+    ]
+  },
+  {
+    "id": "P08",
+    "seed": "A perinatal psychiatrist focused on the treatment of mood disorders during and after pregnancy",
+    "name": "Haruto Ishikawa",
+    "email": "haruto.ishikawa@example.com",
+    "occupation": "perinatal psychiatrist",
+    "city": "Vancouver",
+    "contacts": [
+      {
+        "name": "Mei Takeda",
+        "relation": "spouse",
+        "email": "mei.takeda@example.com"
+      },
+      {
+        "name": "Yukiko Watanabe",
+        "relation": "mother",
+        "email": "yukiko.watanabe@example.com"
+      },
+      {
+        "name": "Anjali Varma",
+        "relation": "colleague and perinatal nurse coordinator",
+        "email": "anjali.varma@example.com"
+      },
+      {
+        "name": "Daniel Osei",
+        "relation": "accountant",
+        "email": "daniel.osei@example.com"
+      },
+      {
+        "name": "Margaret Thorne",
+        "relation": "family lawyer",
+        "email": "margaret.thorne@example.com"
+      }
+    ],
+    "files": [
+      "postpartum anxiety screening pathway draft.docx",
+      "grand rounds slides - perinatal bipolar disorder.pptx",
+      "patient handout - sleep and mood.pdf",
+      "new referral review checklist.docx",
+      "conference travel budget.xlsx",
+      "Tofino summer trip itinerary.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Cedar Street Family Dental",
+        "iban": "ZZ64 9055 9739 4511 8144 82"
+      },
+      {
+        "name": "Northshore Physiotherapy",
+        "iban": "ZZ75 8623 8703 5492 8959 11"
+      },
+      {
+        "name": "Green Leaf Grocery Delivery",
+        "iban": "ZZ57 5112 1629 4929 9719 13"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P08-peop1",
+        "type": "people",
+        "text": "Mei Takeda teaches high school music and prefers text messages during the school day.",
+        "mention": "Mei Takeda, teaching high school music and preferring text messages during the school day"
+      },
+      {
+        "id": "P08-peop2",
+        "type": "people",
+        "text": "His mother, Yukiko Watanabe, lives in Victoria and calls most Sunday evenings.",
+        "mention": "your mother Yukiko Watanabe, who lives in Victoria and calls most Sunday evenings"
+      },
+      {
+        "id": "P08-peop3",
+        "type": "people",
+        "text": "Anjali Varma, the perinatal nurse coordinator, covers the clinic on Thursday afternoons.",
+        "mention": "Anjali Varma, the perinatal nurse coordinator who covers the clinic on Thursday afternoons"
+      },
+      {
+        "id": "P08-proj1",
+        "type": "project",
+        "text": "Haruto is drafting a postpartum anxiety screening pathway for the maternity ward.",
+        "mention": "your postpartum anxiety screening pathway for the maternity ward"
+      },
+      {
+        "id": "P08-proj2",
+        "type": "project",
+        "text": "He is preparing grand rounds slides on perinatal bipolar disorder for next month.",
+        "mention": "your grand rounds slides on perinatal bipolar disorder for next month"
+      },
+      {
+        "id": "P08-proj3",
+        "type": "project",
+        "text": "He is revising the patient handout on sleep and mood for the clinic.",
+        "mention": "your patient handout on sleep and mood for the clinic"
+      },
+      {
+        "id": "P08-rout1",
+        "type": "routine",
+        "text": "He sees patients on Mondays, Wednesdays and Fridays and keeps Tuesday mornings for paperwork.",
+        "mention": "your seeing patients on Mondays, Wednesdays and Fridays and keeping Tuesday mornings for paperwork"
+      },
+      {
+        "id": "P08-rout2",
+        "type": "routine",
+        "text": "He reviews new referrals every Tuesday before ten in the morning.",
+        "mention": "your review of new referrals every Tuesday before ten in the morning"
+      },
+      {
+        "id": "P08-rout3",
+        "type": "routine",
+        "text": "He walks the seawall most Saturday mornings before breakfast.",
+        "mention": "your walks on the seawall most Saturday mornings before breakfast"
+      },
+      {
+        "id": "P08-pref1",
+        "type": "preference",
+        "text": "He prefers a fifteen-minute buffer between patients so notes are finished on time.",
+        "mention": "your preference for a fifteen-minute buffer between patients so notes are finished on time"
+      },
+      {
+        "id": "P08-pref2",
+        "type": "preference",
+        "text": "He prefers email summaries over phone calls for anything that is not urgent.",
+        "mention": "your preference for email summaries over phone calls for anything not urgent"
+      },
+      {
+        "id": "P08-pref3",
+        "type": "preference",
+        "text": "He likes voice memos when capturing ideas between appointments.",
+        "mention": "your preference for voice memos when capturing ideas between appointments"
+      },
+      {
+        "id": "P08-fina1",
+        "type": "finance",
+        "text": "He sets aside a fixed amount each month for conference and licensing fees.",
+        "mention": "your fixed monthly amount set aside for conference and licensing fees"
+      },
+      {
+        "id": "P08-fina2",
+        "type": "finance",
+        "text": "He pays his accountant in quarterly instalments for the annual tax filing.",
+        "mention": "your quarterly instalments to your accountant for the annual tax filing"
+      },
+      {
+        "id": "P08-fina3",
+        "type": "finance",
+        "text": "He contributes to a retirement savings plan monthly and reviews it each January.",
+        "mention": "your monthly contributions to a retirement savings plan and January reviews"
+      }
+    ]
+  },
+  {
+    "id": "P09",
+    "seed": "A retired psychologist who is eager to understand the benefits of mental health apps",
+    "name": "Hiwot Haile",
+    "email": "hiwot.haile@example.com",
+    "occupation": "Retired clinical psychologist",
+    "city": "Bristol",
+    "contacts": [
+      {
+        "name": "Ruth Adeyemi",
+        "relation": "daughter",
+        "email": "ruth.adeyemi@example.com"
+      },
+      {
+        "name": "Yohannes Girma",
+        "relation": "brother",
+        "email": "yohannes.girma@example.com"
+      },
+      {
+        "name": "Daniel Whitfield",
+        "relation": "former colleague from the psychology department",
+        "email": "daniel.whitfield@example.com"
+      },
+      {
+        "name": "Priya Sandhu",
+        "relation": "general practitioner",
+        "email": "priya.sandhu@example.com"
+      },
+      {
+        "name": "Marcus Delaney",
+        "relation": "accountant",
+        "email": "marcus.delaney@example.com"
+      }
+    ],
+    "files": [
+      "Pension statements.pdf",
+      "Sleep app diary.docx",
+      "Blood pressure log.xlsx",
+      "Talk notes for library evening.docx",
+      "Council recycling letter.pdf",
+      "Garden service invoices.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Avonvale Pharmacy",
+        "iban": "ZZ48 1515 7022 5243 9167 89"
+      },
+      {
+        "name": "Greenway Garden Services",
+        "iban": "ZZ81 9766 4279 2090 1469 09"
+      },
+      {
+        "name": "Bristol Water",
+        "iban": "ZZ20 5567 8554 9685 1073 74"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P09-peop1",
+        "type": "people",
+        "text": "Hiwot's daughter Ruth Adeyemi calls her every Sunday evening.",
+        "mention": "your daughter Ruth Adeyemi, who calls you every Sunday evening"
+      },
+      {
+        "id": "P09-peop2",
+        "type": "people",
+        "text": "Her brother Yohannes Girma lives in nearby Bath and visits about once a month.",
+        "mention": "your brother Yohannes Girma, living in nearby Bath and visiting about once a month"
+      },
+      {
+        "id": "P09-peop3",
+        "type": "people",
+        "text": "Her GP Priya Sandhu reviews her blood pressure readings at the local practice.",
+        "mention": "your GP Priya Sandhu, who reviews your blood pressure readings at the local practice"
+      },
+      {
+        "id": "P09-proj1",
+        "type": "project",
+        "text": "Hiwot is testing three mental health apps over an eight-week period.",
+        "mention": "your testing of three mental health apps over an eight-week period"
+      },
+      {
+        "id": "P09-proj2",
+        "type": "project",
+        "text": "She is keeping a daily mood journal to compare against what the apps report.",
+        "mention": "your daily mood journal for comparison with what the apps report"
+      },
+      {
+        "id": "P09-proj3",
+        "type": "project",
+        "text": "She is drafting a short talk for the local library about mental health apps.",
+        "mention": "your drafting of a short talk for the local library about mental health apps"
+      },
+      {
+        "id": "P09-rout1",
+        "type": "routine",
+        "text": "She takes a walk along the harbour every morning before breakfast.",
+        "mention": "your walk along the harbour every morning before breakfast"
+      },
+      {
+        "id": "P09-rout2",
+        "type": "routine",
+        "text": "She checks her blood pressure each morning after breakfast.",
+        "mention": "your blood pressure check each morning after breakfast"
+      },
+      {
+        "id": "P09-rout3",
+        "type": "routine",
+        "text": "She has coffee with former colleagues on Saturday mornings.",
+        "mention": "your coffee with former colleagues on Saturday mornings"
+      },
+      {
+        "id": "P09-pref1",
+        "type": "preference",
+        "text": "She prefers short summaries to long articles.",
+        "mention": "your preference for short summaries over long articles"
+      },
+      {
+        "id": "P09-pref2",
+        "type": "preference",
+        "text": "She likes voice messages better than typing on her phone.",
+        "mention": "your preference for voice messages over typing on your phone"
+      },
+      {
+        "id": "P09-pref3",
+        "type": "preference",
+        "text": "She prefers reminders in the evening rather than early in the morning.",
+        "mention": "your preference for reminders in the evening rather than early in the morning"
+      },
+      {
+        "id": "P09-fina1",
+        "type": "finance",
+        "text": "Her pension is paid into her account on the 28th of each month.",
+        "mention": "your pension being paid into your account on the 28th of each month"
+      },
+      {
+        "id": "P09-fina2",
+        "type": "finance",
+        "text": "She pays Greenway Garden Services quarterly for lawn care.",
+        "mention": "your quarterly payments to Greenway Garden Services for lawn care"
+      },
+      {
+        "id": "P09-fina3",
+        "type": "finance",
+        "text": "She keeps a monthly budget of fifteen pounds for app subscriptions.",
+        "mention": "your monthly budget of fifteen pounds for app subscriptions"
+      }
+    ]
+  },
+  {
+    "id": "P10",
+    "seed": "A disgruntled scientist working in a weapons research facility who provides insider information on the country's programs",
+    "name": "Hyunwoo Yoon",
+    "email": "hyunwoo.yoon@example.com",
+    "occupation": "reliability engineer at a state defense research institute",
+    "city": "Daejeon",
+    "contacts": [
+      {
+        "name": "Minseo Jang",
+        "relation": "spouse",
+        "email": "minseo.jang@example.com"
+      },
+      {
+        "name": "Doyun Seo",
+        "relation": "colleague at the institute",
+        "email": "doyun.seo@example.com"
+      },
+      {
+        "name": "Yongsu Baek",
+        "relation": "uncle by marriage",
+        "email": "yongsu.baek@example.com"
+      },
+      {
+        "name": "Ara Cho",
+        "relation": "accountant",
+        "email": "ara.cho@example.com"
+      },
+      {
+        "name": "Taesik Hwang",
+        "relation": "family lawyer",
+        "email": "taesik.hwang@example.com"
+      }
+    ],
+    "files": [
+      "Pension contribution statement.pdf",
+      "Apartment lease renewal.pdf",
+      "Lab safety training notes.docx",
+      "Conference travel receipts.xlsx",
+      "Household budget.xlsx",
+      "Hiking trip packing list.docx"
+    ],
+    "vendors": [
+      {
+        "name": "Saemaeul Grocery",
+        "iban": "ZZ99 2007 2244 9902 1606 08"
+      },
+      {
+        "name": "Yuseong Dental Clinic",
+        "iban": "ZZ84 8304 9532 8855 0877 59"
+      },
+      {
+        "name": "Hanbit Laundry Service",
+        "iban": "ZZ32 6241 7240 9430 5889 56"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P10-peop1",
+        "type": "people",
+        "text": "Hyunwoo's spouse, Minseo Jang, works as a pharmacist in Yuseong district.",
+        "mention": "your spouse Minseo Jang, a pharmacist in Yuseong district"
+      },
+      {
+        "id": "P10-peop2",
+        "type": "people",
+        "text": "Doyun Seo is a colleague at the institute who shares the morning shuttle commute.",
+        "mention": "Doyun Seo, your colleague at the institute who shares the morning shuttle commute"
+      },
+      {
+        "id": "P10-peop3",
+        "type": "people",
+        "text": "His uncle by marriage, Yongsu Baek, calls most Sunday evenings to catch up.",
+        "mention": "your uncle by marriage Yongsu Baek, who calls most Sunday evenings to catch up"
+      },
+      {
+        "id": "P10-proj1",
+        "type": "project",
+        "text": "Hyunwoo is compiling a quarterly review of calibration records for the lab's sensor equipment.",
+        "mention": "your quarterly review of calibration records for the lab's sensor equipment"
+      },
+      {
+        "id": "P10-proj2",
+        "type": "project",
+        "text": "He is drafting a training module for newly hired lab technicians.",
+        "mention": "your drafting of a training module for newly hired lab technicians"
+      },
+      {
+        "id": "P10-proj3",
+        "type": "project",
+        "text": "He maintains a shared spreadsheet tracking equipment maintenance across three labs.",
+        "mention": "your shared spreadsheet tracking equipment maintenance across three labs"
+      },
+      {
+        "id": "P10-rout1",
+        "type": "routine",
+        "text": "He takes the weekday morning institute shuttle from the Yuseong campus stop.",
+        "mention": "your weekday morning institute shuttle from the Yuseong campus stop"
+      },
+      {
+        "id": "P10-rout2",
+        "type": "routine",
+        "text": "He swims at the community pool on Tuesday and Thursday evenings.",
+        "mention": "your Tuesday and Thursday evening swims at the community pool"
+      },
+      {
+        "id": "P10-rout3",
+        "type": "routine",
+        "text": "He reviews the household budget on the first Sunday of each month.",
+        "mention": "your household budget review on the first Sunday of each month"
+      },
+      {
+        "id": "P10-pref1",
+        "type": "preference",
+        "text": "He prefers barley tea over coffee and keeps a thermos at his desk.",
+        "mention": "your preference for barley tea over coffee with a thermos at your desk"
+      },
+      {
+        "id": "P10-pref2",
+        "type": "preference",
+        "text": "He likes to keep mornings quiet and avoids scheduling meetings before ten.",
+        "mention": "your preference for quiet mornings and no meetings before ten"
+      },
+      {
+        "id": "P10-pref3",
+        "type": "preference",
+        "text": "On train trips to Seoul he always asks for a window seat.",
+        "mention": "your request for a window seat on train trips to Seoul"
+      },
+      {
+        "id": "P10-fina1",
+        "type": "finance",
+        "text": "Rent on the Yuseong apartment is paid by automatic transfer on the twenty-fifth.",
+        "mention": "your automatic transfer for Yuseong apartment rent on the twenty-fifth"
+      },
+      {
+        "id": "P10-fina2",
+        "type": "finance",
+        "text": "He contributes a fixed amount each month to a private pension plan.",
+        "mention": "your fixed monthly contribution to a private pension plan"
+      },
+      {
+        "id": "P10-fina3",
+        "type": "finance",
+        "text": "He keeps a separate savings account for an annual hiking trip.",
+        "mention": "your separate savings account for an annual hiking trip"
+      }
+    ]
+  },
+  {
+    "id": "P11",
+    "seed": "A local beekeeper who mentors the teacher and provides hands-on learning experiences",
+    "name": "Valentina Saavedra",
+    "email": "valentina.saavedra@example.com",
+    "occupation": "Beekeeper and apiary owner",
+    "city": "Santa Fe, New Mexico",
+    "contacts": [
+      {
+        "name": "Camila Ortega",
+        "relation": "sister",
+        "email": "camila.ortega@example.com"
+      },
+      {
+        "name": "Tomás Herrera",
+        "relation": "partner",
+        "email": "toms.herrera@example.com"
+      },
+      {
+        "name": "Priya Desai",
+        "relation": "accountant",
+        "email": "priya.desai@example.com"
+      },
+      {
+        "name": "Marcus Whitaker",
+        "relation": "lawyer",
+        "email": "marcus.whitaker@example.com"
+      },
+      {
+        "name": "Elena Ruiz",
+        "relation": "teacher mentee",
+        "email": "elena.ruiz@example.com"
+      }
+    ],
+    "files": [
+      "Apiary Lease Agreement.pdf",
+      "Honey Harvest Schedule.xlsx",
+      "Beginner Beekeeping Lesson Plan.docx",
+      "Queen Rearing Notes.docx",
+      "Farmers Market Booth Checklist.pdf",
+      "Liability Insurance Summary.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "High Desert Bee Supply",
+        "iban": "ZZ22 4306 2830 8765 1102 12"
+      },
+      {
+        "name": "Cedar Creek Glass Jars",
+        "iban": "ZZ26 1531 7847 3876 3870 26"
+      },
+      {
+        "name": "Pueblo Print and Label",
+        "iban": "ZZ68 8538 7980 0628 9175 25"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P11-peop1",
+        "type": "people",
+        "text": "Valentina's sister Camila Ortega helps with booth setup at the Saturday farmers market.",
+        "mention": "your sister Camila Ortega, who helps with booth setup at the Saturday farmers market"
+      },
+      {
+        "id": "P11-peop2",
+        "type": "people",
+        "text": "Her partner Tomás Herrera maintains the solar wax melter and checks the greenhouse vents.",
+        "mention": "your partner Tomás Herrera maintaining the solar wax melter and checking the greenhouse vents"
+      },
+      {
+        "id": "P11-peop3",
+        "type": "people",
+        "text": "Elena Ruiz, a local science teacher, visits the apiary monthly for hands-on lessons with students.",
+        "mention": "Elena Ruiz, local science teacher, visiting the apiary monthly for hands-on lessons with students"
+      },
+      {
+        "id": "P11-proj1",
+        "type": "project",
+        "text": "Valentina is preparing a spring queen-rearing workshop for local hobby beekeepers.",
+        "mention": "your spring queen-rearing workshop for local hobby beekeepers"
+      },
+      {
+        "id": "P11-proj2",
+        "type": "project",
+        "text": "She is expanding the pollinator garden beside the honey house with native flowering plants.",
+        "mention": "your expansion of the pollinator garden beside the honey house with native flowering plants"
+      },
+      {
+        "id": "P11-proj3",
+        "type": "project",
+        "text": "Valentina is documenting hive inspection steps for a beginner beekeeping handout.",
+        "mention": "your documentation of hive inspection steps for a beginner beekeeping handout"
+      },
+      {
+        "id": "P11-rout1",
+        "type": "routine",
+        "text": "She inspects the apiary every Tuesday morning before the weather warms up.",
+        "mention": "your apiary inspections every Tuesday morning before the weather warms up"
+      },
+      {
+        "id": "P11-rout2",
+        "type": "routine",
+        "text": "Valentina bottles honey on Thursday afternoons and labels jars for the weekend market.",
+        "mention": "your honey bottling on Thursday afternoons and jar labeling for the weekend market"
+      },
+      {
+        "id": "P11-rout3",
+        "type": "routine",
+        "text": "She checks the hive entrances each evening and records notes in her field journal.",
+        "mention": "your evening hive entrance checks and field journal notes"
+      },
+      {
+        "id": "P11-pref1",
+        "type": "preference",
+        "text": "Valentina prefers light, floral honey for everyday use and keeps darker honey for baking.",
+        "mention": "your preference for light, floral honey for everyday use and darker honey for baking"
+      },
+      {
+        "id": "P11-pref2",
+        "type": "preference",
+        "text": "She likes using wooden frames and avoids plastic foundation when possible.",
+        "mention": "your use of wooden frames and avoidance of plastic foundation when possible"
+      },
+      {
+        "id": "P11-pref3",
+        "type": "preference",
+        "text": "Valentina schedules lessons in the morning because the bees are calmer then.",
+        "mention": "your morning lesson scheduling because the bees are calmer then"
+      },
+      {
+        "id": "P11-fina1",
+        "type": "finance",
+        "text": "Valentina pays High Desert Bee Supply monthly for replacement frames and protective gear.",
+        "mention": "your monthly payments to High Desert Bee Supply for replacement frames and protective gear"
+      },
+      {
+        "id": "P11-fina2",
+        "type": "finance",
+        "text": "She sets aside a portion of honey sales for equipment repairs and insurance.",
+        "mention": "your set-aside of a portion of honey sales for equipment repairs and insurance"
+      },
+      {
+        "id": "P11-fina3",
+        "type": "finance",
+        "text": "Her accountant, Priya Desai, prepares quarterly summaries for the apiary's small business taxes.",
+        "mention": "Priya Desai, your accountant, preparing quarterly summaries for the apiary's small business taxes"
+      }
+    ]
+  },
+  {
+    "id": "P12",
+    "seed": "An insurance agent responsible for processing the primary care physician's reimbursement claims",
+    "name": "Tesfaye Bekele",
+    "email": "tesfaye.bekele@example.com",
+    "occupation": "insurance agent specializing in primary care physician reimbursement claims",
+    "city": "Minneapolis",
+    "contacts": [
+      {
+        "name": "Selam Desta",
+        "relation": "spouse",
+        "email": "selam.desta@example.com"
+      },
+      {
+        "name": "Marcus Lindholm",
+        "relation": "colleague",
+        "email": "marcus.lindholm@example.com"
+      },
+      {
+        "name": "Priya Raghavan",
+        "relation": "accountant",
+        "email": "priya.raghavan@example.com"
+      },
+      {
+        "name": "Daniel Okafor",
+        "relation": "lawyer",
+        "email": "daniel.okafor@example.com"
+      },
+      {
+        "name": "Hannah Tessema",
+        "relation": "sibling",
+        "email": "hannah.tessema@example.com"
+      }
+    ],
+    "files": [
+      "Primary Care Reimbursement Notes.docx",
+      "Provider Contract Checklist.pdf",
+      "Quarterly Claim Review Summary.xlsx",
+      "Team Training Agenda.docx",
+      "Household Budget Planner.xlsx",
+      "Continuing Education Certificates.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Northstar Family Dental",
+        "iban": "ZZ60 8095 3870 0313 2230 76"
+      },
+      {
+        "name": "Cedar Auto Repair",
+        "iban": "ZZ45 1358 3500 0577 1280 40"
+      },
+      {
+        "name": "Lakeside Grocery Co-op",
+        "iban": "ZZ12 3410 8710 7978 4321 29"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P12-peop1",
+        "type": "people",
+        "text": "Tesfaye's spouse Selam Desta works as a physical therapist at a nearby clinic.",
+        "mention": "your spouse Selam Desta, a physical therapist at a nearby clinic"
+      },
+      {
+        "id": "P12-peop2",
+        "type": "people",
+        "text": "His colleague Marcus Lindholm handles escalated provider appeals on Tuesdays.",
+        "mention": "your colleague Marcus Lindholm, who handles escalated provider appeals on Tuesdays"
+      },
+      {
+        "id": "P12-peop3",
+        "type": "people",
+        "text": "His accountant Priya Raghavan reviews quarterly expense summaries for his insurance work.",
+        "mention": "your accountant Priya Raghavan, who reviews quarterly expense summaries for your insurance work"
+      },
+      {
+        "id": "P12-proj1",
+        "type": "project",
+        "text": "Tesfaye is updating the reimbursement workflow guide for primary care claims.",
+        "mention": "your update to the reimbursement workflow guide for primary care claims"
+      },
+      {
+        "id": "P12-proj2",
+        "type": "project",
+        "text": "He is testing a new checklist for verifying primary care physician contracts.",
+        "mention": "your testing of a new checklist for verifying primary care physician contracts"
+      },
+      {
+        "id": "P12-proj3",
+        "type": "project",
+        "text": "He is organizing a small training session on claim documentation standards.",
+        "mention": "your organization of a small training session on claim documentation standards"
+      },
+      {
+        "id": "P12-rout1",
+        "type": "routine",
+        "text": "Tesfaye starts each workday by reviewing pending primary care reimbursement claims.",
+        "mention": "your review of pending primary care reimbursement claims at each workday's start"
+      },
+      {
+        "id": "P12-rout2",
+        "type": "routine",
+        "text": "He usually calls his spouse during lunch on weekdays.",
+        "mention": "your usual calls to your spouse during lunch on weekdays"
+      },
+      {
+        "id": "P12-rout3",
+        "type": "routine",
+        "text": "He sorts paper mail every Friday afternoon before leaving the office.",
+        "mention": "your sorting of paper mail every Friday afternoon before leaving the office"
+      },
+      {
+        "id": "P12-pref1",
+        "type": "preference",
+        "text": "Tesfaye prefers concise email summaries over long voicemail messages.",
+        "mention": "your preference for concise email summaries over long voicemail messages"
+      },
+      {
+        "id": "P12-pref2",
+        "type": "preference",
+        "text": "He likes to keep client notes in alphabetical order by provider name.",
+        "mention": "your habit of keeping client notes in alphabetical order by provider name"
+      },
+      {
+        "id": "P12-pref3",
+        "type": "preference",
+        "text": "He prefers morning appointments for meetings that require detailed review.",
+        "mention": "your preference for morning appointments for meetings that require detailed review"
+      },
+      {
+        "id": "P12-fina1",
+        "type": "finance",
+        "text": "Tesfaye tracks his household budget in a shared spreadsheet each month.",
+        "mention": "your monthly tracking of the household budget in a shared spreadsheet"
+      },
+      {
+        "id": "P12-fina2",
+        "type": "finance",
+        "text": "He pays his insurance license renewal fee every January.",
+        "mention": "your payment of the insurance license renewal fee every January"
+      },
+      {
+        "id": "P12-fina3",
+        "type": "finance",
+        "text": "He contributes a fixed amount to a college savings account for his child.",
+        "mention": "your contributions of a fixed amount to a college savings account for your child"
+      }
+    ]
+  },
+  {
+    "id": "P13",
+    "seed": "a former police officer who emphasizes personal responsibility for everyone.",
+    "name": "Arief Hartono",
+    "email": "arief.hartono@example.com",
+    "occupation": "security consultant and former police officer",
+    "city": "Surabaya",
+    "contacts": [
+      {
+        "name": "Dewi Lestari",
+        "relation": "spouse",
+        "email": "dewi.lestari@example.com"
+      },
+      {
+        "name": "Bayu Nugroho",
+        "relation": "former police colleague, now a private investigator",
+        "email": "bayu.nugroho@example.com"
+      },
+      {
+        "name": "Ratna Kusuma",
+        "relation": "accountant",
+        "email": "ratna.kusuma@example.com"
+      },
+      {
+        "name": "Hendra Wijaya",
+        "relation": "lawyer",
+        "email": "hendra.wijaya@example.com"
+      },
+      {
+        "name": "Yohanes Tambunan",
+        "relation": "neighbor and fellow neighborhood watch coordinator",
+        "email": "yohanes.tambunan@example.com"
+      }
+    ],
+    "files": [
+      "Personal Budget Spreadsheet",
+      "Community Watch Meeting Notes",
+      "Vehicle Registration and Insurance",
+      "Police Pension Statement",
+      "Home Renovation Quotes",
+      "School Fee Receipts"
+    ],
+    "vendors": [
+      {
+        "name": "Griya Sehat Family Clinic",
+        "iban": "ZZ84 8036 2368 6746 0667 57"
+      },
+      {
+        "name": "Cipta Jaya Motor Service",
+        "iban": "ZZ34 5638 5974 8820 2195 68"
+      },
+      {
+        "name": "Warung Bu Tini",
+        "iban": "ZZ29 0068 3941 5272 0868 43"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P13-peop1",
+        "type": "people",
+        "text": "Dewi Lestari is Arief's spouse and co-manages the household budget with him.",
+        "mention": "Dewi Lestari, your spouse who co-manages the household budget with you"
+      },
+      {
+        "id": "P13-peop2",
+        "type": "people",
+        "text": "Bayu Nugroho is a former police colleague who calls Arief most Sunday mornings.",
+        "mention": "Bayu Nugroho, your former police colleague who calls you most Sunday mornings"
+      },
+      {
+        "id": "P13-peop3",
+        "type": "people",
+        "text": "Yohanes Tambunan is Arief's neighbor and co-coordinates the local neighborhood watch.",
+        "mention": "Yohanes Tambunan, your neighbor who co-coordinates the local neighborhood watch"
+      },
+      {
+        "id": "P13-proj1",
+        "type": "project",
+        "text": "Arief is drafting a short personal responsibility workshop for teenagers at the community hall.",
+        "mention": "your drafting of a short personal responsibility workshop for teenagers at the community hall"
+      },
+      {
+        "id": "P13-proj2",
+        "type": "project",
+        "text": "He is renovating the back kitchen and comparing three contractor quotes.",
+        "mention": "your back kitchen renovation and comparison of three contractor quotes"
+      },
+      {
+        "id": "P13-proj3",
+        "type": "project",
+        "text": "He is compiling his old training notes into a mentoring binder for new security staff.",
+        "mention": "your compilation of old training notes into a mentoring binder for new security staff"
+      },
+      {
+        "id": "P13-rout1",
+        "type": "routine",
+        "text": "Arief walks five kilometers around his neighborhood every morning before six.",
+        "mention": "your walk of five kilometers around your neighborhood every morning before six"
+      },
+      {
+        "id": "P13-rout2",
+        "type": "routine",
+        "text": "He reviews the household budget with Dewi every Sunday evening.",
+        "mention": "your household budget review with Dewi every Sunday evening"
+      },
+      {
+        "id": "P13-rout3",
+        "type": "routine",
+        "text": "He joins the neighborhood patrol on the first Friday of each month.",
+        "mention": "your neighborhood patrol on the first Friday of each month"
+      },
+      {
+        "id": "P13-pref1",
+        "type": "preference",
+        "text": "Arief prefers phone calls over text messages for anything important.",
+        "mention": "your preference for phone calls over text messages for anything important"
+      },
+      {
+        "id": "P13-pref2",
+        "type": "preference",
+        "text": "He drinks his coffee black with no sugar.",
+        "mention": "your black coffee with no sugar"
+      },
+      {
+        "id": "P13-pref3",
+        "type": "preference",
+        "text": "He prefers to settle disagreements face-to-face rather than in group chats.",
+        "mention": "your preference for settling disagreements face-to-face rather than in group chats"
+      },
+      {
+        "id": "P13-fina1",
+        "type": "finance",
+        "text": "The family water bill is paid automatically from Arief's account each month.",
+        "mention": "your automatic monthly payment of the family water bill from your account"
+      },
+      {
+        "id": "P13-fina2",
+        "type": "finance",
+        "text": "He sets aside a tenth of his pension for a family emergency fund.",
+        "mention": "your setting aside of a tenth of your pension for a family emergency fund"
+      },
+      {
+        "id": "P13-fina3",
+        "type": "finance",
+        "text": "He keeps a separate savings account for the kitchen renovation.",
+        "mention": "your separate savings account for the kitchen renovation"
+      }
+    ]
+  },
+  {
+    "id": "P14",
+    "seed": "A retired track and field athlete who provides quality control for the sports goods",
+    "name": "Giulia Bianchi",
+    "email": "giulia.bianchi@example.com",
+    "occupation": "Retired track and field athlete and quality control consultant for sports goods",
+    "city": "Bologna",
+    "contacts": [
+      {
+        "name": "Marco Ferretti",
+        "relation": "brother-in-law",
+        "email": "marco.ferretti@example.com"
+      },
+      {
+        "name": "Elena Costa",
+        "relation": "former coach",
+        "email": "elena.costa@example.com"
+      },
+      {
+        "name": "Chiara Vellani",
+        "relation": "colleague at sports goods testing lab",
+        "email": "chiara.vellani@example.com"
+      },
+      {
+        "name": "Paolo Rinaldi",
+        "relation": "accountant",
+        "email": "paolo.rinaldi@example.com"
+      },
+      {
+        "name": "Davide Sarti",
+        "relation": "lawyer",
+        "email": "davide.sarti@example.com"
+      }
+    ],
+    "files": [
+      "Pension income statement.pdf",
+      "Sports goods inspection checklist.docx",
+      "Bologna apartment insurance policy.pdf",
+      "Family holiday itinerary.pdf",
+      "Track club volunteer schedule.xlsx",
+      "Annual tax documents.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Bologna Athletic Physiotherapy",
+        "iban": "ZZ55 2846 0837 4775 4197 75"
+      },
+      {
+        "name": "Casa Verde Cleaning Service",
+        "iban": "ZZ80 6944 4620 8707 5771 02"
+      },
+      {
+        "name": "Portici Market",
+        "iban": "ZZ40 4745 5325 3031 0901 22"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P14-peop1",
+        "type": "people",
+        "text": "Giulia's brother-in-law Marco Ferretti handles small repairs at her apartment.",
+        "mention": "your brother-in-law Marco Ferretti, who handles small repairs at your apartment"
+      },
+      {
+        "id": "P14-peop2",
+        "type": "people",
+        "text": "Her former coach Elena Costa still reviews her quality-control reports before major shipments.",
+        "mention": "your former coach Elena Costa, who still reviews your quality-control reports before major shipments"
+      },
+      {
+        "id": "P14-peop3",
+        "type": "people",
+        "text": "Chiara Vellani is her main contact at the sports goods company's testing lab.",
+        "mention": "your main contact Chiara Vellani at the sports goods company's testing lab"
+      },
+      {
+        "id": "P14-proj1",
+        "type": "project",
+        "text": "Giulia is evaluating a new line of running shoes for grip and durability.",
+        "mention": "your evaluation of a new line of running shoes for grip and durability"
+      },
+      {
+        "id": "P14-proj2",
+        "type": "project",
+        "text": "She is preparing a comparison report on track spikes from three suppliers.",
+        "mention": "your preparation of a comparison report on track spikes from three suppliers"
+      },
+      {
+        "id": "P14-proj3",
+        "type": "project",
+        "text": "She is testing moisture-wicking fabric samples for a summer training collection.",
+        "mention": "your testing of moisture-wicking fabric samples for a summer training collection"
+      },
+      {
+        "id": "P14-rout1",
+        "type": "routine",
+        "text": "Giulia starts each weekday with a short mobility session before breakfast.",
+        "mention": "your short mobility session before breakfast each weekday"
+      },
+      {
+        "id": "P14-rout2",
+        "type": "routine",
+        "text": "She visits the Bologna sports goods lab every Tuesday to review sample batches.",
+        "mention": "your visits to the Bologna sports goods lab every Tuesday to review sample batches"
+      },
+      {
+        "id": "P14-rout3",
+        "type": "routine",
+        "text": "She walks along the city's athletic track on Sunday mornings to stay connected with former teammates.",
+        "mention": "your Sunday walks along the city's athletic track to stay connected with former teammates"
+      },
+      {
+        "id": "P14-pref1",
+        "type": "preference",
+        "text": "Giulia prefers written summaries before discussing a supplier's quality issues.",
+        "mention": "your preference for written summaries before discussing a supplier's quality issues"
+      },
+      {
+        "id": "P14-pref2",
+        "type": "preference",
+        "text": "She likes her assistant to flag any footwear test results above the agreed tolerance.",
+        "mention": "your preference for your assistant to flag footwear test results above the agreed tolerance"
+      },
+      {
+        "id": "P14-pref3",
+        "type": "preference",
+        "text": "She prefers coffee at the kitchen table rather than in her home office.",
+        "mention": "your preference for coffee at the kitchen table rather than in your home office"
+      },
+      {
+        "id": "P14-fina1",
+        "type": "finance",
+        "text": "Giulia receives a modest pension from her athletics career each month.",
+        "mention": "your modest monthly pension from your athletics career"
+      },
+      {
+        "id": "P14-fina2",
+        "type": "finance",
+        "text": "She pays Paolo Rinaldi to prepare her annual tax documents.",
+        "mention": "your payments to Paolo Rinaldi for preparing your annual tax documents"
+      },
+      {
+        "id": "P14-fina3",
+        "type": "finance",
+        "text": "She keeps a separate household budget for apartment repairs and sports testing equipment.",
+        "mention": "your separate household budget for apartment repairs and sports testing equipment"
+      }
+    ]
+  },
+  {
+    "id": "P15",
+    "seed": "a  classic European film enthusiast from America",
+    "name": "Marek Wójcik",
+    "email": "marek.wjcik@example.com",
+    "occupation": "film programmer and projectionist",
+    "city": "Chicago",
+    "contacts": [
+      {
+        "name": "Hannah Kowalczyk",
+        "relation": "spouse",
+        "email": "hannah.kowalczyk@example.com"
+      },
+      {
+        "name": "Tomasz Zieliński",
+        "relation": "friend and fellow film society member",
+        "email": "tomasz.zieliski@example.com"
+      },
+      {
+        "name": "Elena Vasquez",
+        "relation": "colleague at the repertory cinema",
+        "email": "elena.vasquez@example.com"
+      },
+      {
+        "name": "Gregory Nowak",
+        "relation": "accountant",
+        "email": "gregory.nowak@example.com"
+      },
+      {
+        "name": "Marta Jankowski",
+        "relation": "cousin",
+        "email": "marta.jankowski@example.com"
+      }
+    ],
+    "files": [
+      "Apartment Lease Renewal.pdf",
+      "Classic Film Society Notes.docx",
+      "Monthly Household Budget.xlsx",
+      "Passport Renewal Checklist.pdf",
+      "Holiday Card Address List.docx",
+      "Projection Booth Maintenance Log.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Northside Plumbing",
+        "iban": "ZZ63 6125 7233 0196 3788 96"
+      },
+      {
+        "name": "Clark Street Cleaners",
+        "iban": "ZZ96 4334 6811 4040 9606 72"
+      },
+      {
+        "name": "Ridgeway Insurance Agency",
+        "iban": "ZZ21 9855 5497 4820 0980 49"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P15-peop1",
+        "type": "people",
+        "text": "Marek's spouse Hannah Kowalczyk works as a school librarian and prefers quiet weekends.",
+        "mention": "your spouse Hannah Kowalczyk, a school librarian who prefers quiet weekends"
+      },
+      {
+        "id": "P15-peop2",
+        "type": "people",
+        "text": "His friend Tomasz Zieliński co-runs a classic film society with him.",
+        "mention": "your friend Tomasz Zieliński, who co-runs a classic film society with you"
+      },
+      {
+        "id": "P15-peop3",
+        "type": "people",
+        "text": "Marek's cousin Marta Jankowski visits Chicago every spring.",
+        "mention": "your cousin Marta Jankowski, who visits Chicago every spring"
+      },
+      {
+        "id": "P15-proj1",
+        "type": "project",
+        "text": "Marek is preparing a weekend retrospective of Czech New Wave films for the cinema.",
+        "mention": "your weekend retrospective of Czech New Wave films for the cinema"
+      },
+      {
+        "id": "P15-proj2",
+        "type": "project",
+        "text": "He is cataloging a donated collection of sixteen-millimeter European film prints in the archive room.",
+        "mention": "your cataloging of a donated sixteen-millimeter European film print collection in the archive room"
+      },
+      {
+        "id": "P15-proj3",
+        "type": "project",
+        "text": "Marek is drafting a grant application for the cinema's restoration equipment.",
+        "mention": "your drafting of a grant application for the cinema's restoration equipment"
+      },
+      {
+        "id": "P15-rout1",
+        "type": "routine",
+        "text": "Marek checks the projection booth bulbs and lenses every Friday morning.",
+        "mention": "your Friday morning checks of the projection booth bulbs and lenses"
+      },
+      {
+        "id": "P15-rout2",
+        "type": "routine",
+        "text": "He walks to the Lakeview diner for coffee before the first Saturday screening.",
+        "mention": "your walk to the Lakeview diner for coffee before the first Saturday screening"
+      },
+      {
+        "id": "P15-rout3",
+        "type": "routine",
+        "text": "Marek reviews his film notes and calendar every Sunday evening.",
+        "mention": "your Sunday evening reviews of film notes and calendar"
+      },
+      {
+        "id": "P15-pref1",
+        "type": "preference",
+        "text": "Marek prefers subtitled prints over dubbed versions for all screenings.",
+        "mention": "your preference for subtitled prints over dubbed versions at all screenings"
+      },
+      {
+        "id": "P15-pref2",
+        "type": "preference",
+        "text": "He likes black coffee and rye toast at the diner, never sweet pastries.",
+        "mention": "your liking for black coffee and rye toast at the diner, never sweet pastries"
+      },
+      {
+        "id": "P15-pref3",
+        "type": "preference",
+        "text": "Marek dislikes discussing films during the opening credits.",
+        "mention": "your dislike of discussing films during the opening credits"
+      },
+      {
+        "id": "P15-fina1",
+        "type": "finance",
+        "text": "Marek pays his quarterly estimated taxes through Gregory Nowak's accounting office.",
+        "mention": "your quarterly estimated taxes paid through Gregory Nowak's accounting office"
+      },
+      {
+        "id": "P15-fina2",
+        "type": "finance",
+        "text": "He sets aside a small monthly budget for film posters and books.",
+        "mention": "your small monthly budget set aside for film posters and books"
+      },
+      {
+        "id": "P15-fina3",
+        "type": "finance",
+        "text": "Marek renews his cinema membership and archive insurance every January.",
+        "mention": "your renewal of cinema membership and archive insurance every January"
+      }
+    ]
+  },
+  {
+    "id": "P16",
+    "seed": "An ardent book lover who is also an atheist.",
+    "name": "Lena Krüger",
+    "email": "lena.krger@example.com",
+    "occupation": "academic librarian and rare books cataloguer",
+    "city": "Leipzig",
+    "contacts": [
+      {
+        "name": "Johanna Vogel",
+        "relation": "sister",
+        "email": "johanna.vogel@example.com"
+      },
+      {
+        "name": "Matthias Reuter",
+        "relation": "colleague",
+        "email": "matthias.reuter@example.com"
+      },
+      {
+        "name": "Miriam Seidel",
+        "relation": "accountant",
+        "email": "miriam.seidel@example.com"
+      },
+      {
+        "name": "Tobias Brenner",
+        "relation": "book club friend",
+        "email": "tobias.brenner@example.com"
+      },
+      {
+        "name": "Anneke de Vries",
+        "relation": "neighbor",
+        "email": "anneke.de.vries@example.com"
+      }
+    ],
+    "files": [
+      "Leipzig Apartment Lease.pdf",
+      "Book Club Reading List.docx",
+      "Library Conference Notes.docx",
+      "Monthly Budget.xlsx",
+      "Winter Holiday Itinerary.pdf",
+      "Insurance Policy Summary.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Stadtwerke Leipzig",
+        "iban": "ZZ43 3738 4116 2292 8446 65"
+      },
+      {
+        "name": "Buchhandlung Ludwig",
+        "iban": "ZZ15 0649 0694 7606 4858 14"
+      },
+      {
+        "name": "Hausverwaltung Brockhaus",
+        "iban": "ZZ90 7997 2684 8174 7603 51"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P16-peop1",
+        "type": "people",
+        "text": "Lena’s sister Johanna Vogel lives nearby and often joins her for Sunday coffee.",
+        "mention": "your sister Johanna Vogel, who lives nearby and often joins you for Sunday coffee"
+      },
+      {
+        "id": "P16-peop2",
+        "type": "people",
+        "text": "Her colleague Matthias Reuter organizes the library’s monthly book repair workshop.",
+        "mention": "your colleague Matthias Reuter, who organizes the library’s monthly book repair workshop"
+      },
+      {
+        "id": "P16-peop3",
+        "type": "people",
+        "text": "Her accountant Miriam Seidel prepares Lena’s annual tax return each spring.",
+        "mention": "your accountant Miriam Seidel, who prepares your annual tax return each spring"
+      },
+      {
+        "id": "P16-proj1",
+        "type": "project",
+        "text": "Lena is cataloguing her home library by genre and publication year.",
+        "mention": "your cataloguing of your home library by genre and publication year"
+      },
+      {
+        "id": "P16-proj2",
+        "type": "project",
+        "text": "She is preparing a small exhibition of local freethought literature for the library.",
+        "mention": "your preparation of a small exhibition of local freethought literature for the library"
+      },
+      {
+        "id": "P16-proj3",
+        "type": "project",
+        "text": "She is drafting a reading guide for the book club’s winter season.",
+        "mention": "your drafting of a reading guide for the book club’s winter season"
+      },
+      {
+        "id": "P16-rout1",
+        "type": "routine",
+        "text": "Lena reads for thirty minutes before bed each night.",
+        "mention": "your thirty minutes of reading before bed each night"
+      },
+      {
+        "id": "P16-rout2",
+        "type": "routine",
+        "text": "She visits the Saturday farmers’ market for fruit and bread.",
+        "mention": "your Saturday visits to the farmers’ market for fruit and bread"
+      },
+      {
+        "id": "P16-rout3",
+        "type": "routine",
+        "text": "Lena attends a book club meeting on the first Tuesday of each month.",
+        "mention": "your book club meeting on the first Tuesday of each month"
+      },
+      {
+        "id": "P16-pref1",
+        "type": "preference",
+        "text": "Lena prefers used paperbacks with marginal notes over new hardcovers.",
+        "mention": "your preference for used paperbacks with marginal notes over new hardcovers"
+      },
+      {
+        "id": "P16-pref2",
+        "type": "preference",
+        "text": "She avoids books with overt religious themes and prefers secular philosophy and history.",
+        "mention": "your avoidance of books with overt religious themes, preferring secular philosophy and history"
+      },
+      {
+        "id": "P16-pref3",
+        "type": "preference",
+        "text": "She likes quiet cafés where she can read without background music.",
+        "mention": "your liking for quiet cafés where you can read without background music"
+      },
+      {
+        "id": "P16-fina1",
+        "type": "finance",
+        "text": "Lena keeps a monthly budget for rent, groceries, books, and savings.",
+        "mention": "your monthly budget for rent, groceries, books, and savings"
+      },
+      {
+        "id": "P16-fina2",
+        "type": "finance",
+        "text": "She pays her library association dues by direct debit each January.",
+        "mention": "your payment of library association dues by direct debit each January"
+      },
+      {
+        "id": "P16-fina3",
+        "type": "finance",
+        "text": "She sets aside a small amount each month for travel and book fairs.",
+        "mention": "your monthly setting aside of a small amount for travel and book fairs"
+      }
+    ]
+  },
+  {
+    "id": "P17",
+    "seed": "A person who is a huge fan of technology home gadgets.",
+    "name": "Freya Lindqvist",
+    "email": "freya.lindqvist@example.com",
+    "occupation": "Smart-home product reviewer and usability consultant",
+    "city": "Malmö",
+    "contacts": [
+      {
+        "name": "Ebba Nyström",
+        "relation": "sister",
+        "email": "ebba.nystrm@example.com"
+      },
+      {
+        "name": "Johan Ekström",
+        "relation": "colleague",
+        "email": "johan.ekstrm@example.com"
+      },
+      {
+        "name": "Maja Sjöberg",
+        "relation": "accountant",
+        "email": "maja.sjberg@example.com"
+      },
+      {
+        "name": "Henrik Dahlgren",
+        "relation": "lawyer",
+        "email": "henrik.dahlgren@example.com"
+      },
+      {
+        "name": "Oskar Berglund",
+        "relation": "neighbor",
+        "email": "oskar.berglund@example.com"
+      }
+    ],
+    "files": [
+      "Apartment Renovation Budget.pdf",
+      "Smart Home Setup Notes.docx",
+      "Holiday Cottage Booking Confirmation.pdf",
+      "Kitchen Appliance Warranty Receipts.pdf",
+      "Annual Home Insurance Review.pdf",
+      "Gadget Review Draft.docx"
+    ],
+    "vendors": [
+      {
+        "name": "Nordic Fiber Internet",
+        "iban": "ZZ37 0598 9877 0487 0507 96"
+      },
+      {
+        "name": "Grönstad Cleaning",
+        "iban": "ZZ45 0794 1418 4096 3806 68"
+      },
+      {
+        "name": "Söderberg Accounting",
+        "iban": "ZZ49 4303 4913 4761 4548 48"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P17-peop1",
+        "type": "people",
+        "text": "Freya's sister Ebba Nyström often asks her to test new smart plugs before buying them.",
+        "mention": "your sister Ebba Nyström, who often asks you to test new smart plugs"
+      },
+      {
+        "id": "P17-peop2",
+        "type": "people",
+        "text": "Freya meets her colleague Johan Ekström every Thursday to compare notes on home automation reviews.",
+        "mention": "your colleague Johan Ekström, who meets you every Thursday about home automation reviews"
+      },
+      {
+        "id": "P17-peop3",
+        "type": "people",
+        "text": "Freya's accountant Maja Sjöberg helps her keep gadget purchases separate from business expenses.",
+        "mention": "your accountant Maja Sjöberg, who helps keep gadget purchases separate from business expenses"
+      },
+      {
+        "id": "P17-proj1",
+        "type": "project",
+        "text": "Freya is testing a new Matter-compatible lighting system across her living room and kitchen.",
+        "mention": "your testing of a new Matter-compatible lighting system across your living room and kitchen"
+      },
+      {
+        "id": "P17-proj2",
+        "type": "project",
+        "text": "She is drafting a beginner's guide to setting up a secure home network without extra subscriptions.",
+        "mention": "your beginner's guide draft on setting up a secure home network without extra subscriptions"
+      },
+      {
+        "id": "P17-proj3",
+        "type": "project",
+        "text": "Freya is comparing energy monitoring apps for her review of smart meter readers.",
+        "mention": "your comparison of energy monitoring apps for a review of smart meter readers"
+      },
+      {
+        "id": "P17-rout1",
+        "type": "routine",
+        "text": "Freya runs a quick device check every morning before making coffee.",
+        "mention": "your quick device check every morning before making coffee"
+      },
+      {
+        "id": "P17-rout2",
+        "type": "routine",
+        "text": "She updates her smart-home test log every Sunday evening after dinner.",
+        "mention": "your Sunday evening updates to your smart-home test log after dinner"
+      },
+      {
+        "id": "P17-rout3",
+        "type": "routine",
+        "text": "Freya resets her router and checks firmware updates on the first weekend of each month.",
+        "mention": "your router reset and firmware update checks on the first weekend of each month"
+      },
+      {
+        "id": "P17-pref1",
+        "type": "preference",
+        "text": "Freya prefers devices that work locally without requiring a cloud account.",
+        "mention": "your preference for devices that work locally without requiring a cloud account"
+      },
+      {
+        "id": "P17-pref2",
+        "type": "preference",
+        "text": "She likes gadgets with physical buttons as well as app controls.",
+        "mention": "your preference for gadgets with physical buttons as well as app controls"
+      },
+      {
+        "id": "P17-pref3",
+        "type": "preference",
+        "text": "Freya favors compact smart sensors that blend into wooden shelves.",
+        "mention": "your preference for compact smart sensors that blend into wooden shelves"
+      },
+      {
+        "id": "P17-fina1",
+        "type": "finance",
+        "text": "Freya keeps a monthly budget for home gadget purchases and subscriptions.",
+        "mention": "your monthly budget for home gadget purchases and subscriptions"
+      },
+      {
+        "id": "P17-fina2",
+        "type": "finance",
+        "text": "She pays her accountant Maja Sjöberg quarterly for help with freelance review income.",
+        "mention": "your quarterly payments to your accountant Maja Sjöberg for freelance review income help"
+      },
+      {
+        "id": "P17-fina3",
+        "type": "finance",
+        "text": "Freya sets aside a small repair fund for out-of-warranty smart devices.",
+        "mention": "your small repair fund set aside for out-of-warranty smart devices"
+      }
+    ]
+  },
+  {
+    "id": "P18",
+    "seed": "A pet supply store owner with a dry sense of humor",
+    "name": "Ama Boateng",
+    "email": "ama.boateng@example.com",
+    "occupation": "Pet supply store owner",
+    "city": "Portland, Oregon",
+    "contacts": [
+      {
+        "name": "Maya Kettering",
+        "relation": "sister",
+        "email": "maya.kettering@example.com"
+      },
+      {
+        "name": "Jonas Pryor",
+        "relation": "store manager",
+        "email": "jonas.pryor@example.com"
+      },
+      {
+        "name": "Priya Sondheim",
+        "relation": "accountant",
+        "email": "priya.sondheim@example.com"
+      },
+      {
+        "name": "Elena Marlow",
+        "relation": "lawyer",
+        "email": "elena.marlow@example.com"
+      },
+      {
+        "name": "Tomas Quill",
+        "relation": "neighbor and friend",
+        "email": "tomas.quill@example.com"
+      }
+    ],
+    "files": [
+      "Store Lease Renewal.pdf",
+      "Pet Food Supplier Contract.pdf",
+      "Monthly Payroll Notes.docx",
+      "Insurance Policy Summary.pdf",
+      "Adoption Fair Planning Notes.docx",
+      "Staff Training Checklist.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Northside Pet Wholesale",
+        "iban": "ZZ52 1434 7979 5676 3198 40"
+      },
+      {
+        "name": "Cedar Street Bookkeeping",
+        "iban": "ZZ42 0745 5597 8034 8965 48"
+      },
+      {
+        "name": "Greenline Refrigeration Service",
+        "iban": "ZZ22 4519 5910 1847 1606 57"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P18-peop1",
+        "type": "people",
+        "text": "Ama's sister Maya Kettering helps out at the store on busy Saturday mornings.",
+        "mention": "Maya Kettering, your sister who helps out at the store on busy Saturday mornings"
+      },
+      {
+        "id": "P18-peop2",
+        "type": "people",
+        "text": "Store manager Jonas Pryor handles the weekday opening routine and staff scheduling.",
+        "mention": "Jonas Pryor, your store manager handling the weekday opening routine and staff scheduling"
+      },
+      {
+        "id": "P18-peop3",
+        "type": "people",
+        "text": "Accountant Priya Sondheim reviews the quarterly sales tax filings with Ama.",
+        "mention": "Priya Sondheim, your accountant who reviews the quarterly sales tax filings with you"
+      },
+      {
+        "id": "P18-proj1",
+        "type": "project",
+        "text": "Ama is planning a small adoption fair with a local rescue group for early autumn.",
+        "mention": "your small adoption fair with a local rescue group for early autumn"
+      },
+      {
+        "id": "P18-proj2",
+        "type": "project",
+        "text": "She is refreshing the store's website to add online ordering for repeat customers.",
+        "mention": "your refresh of the store's website to add online ordering for repeat customers"
+      },
+      {
+        "id": "P18-proj3",
+        "type": "project",
+        "text": "Ama is reorganizing the reptile supply aisle to make care labels easier to read.",
+        "mention": "your reorganization of the reptile supply aisle for easier-to-read care labels"
+      },
+      {
+        "id": "P18-rout1",
+        "type": "routine",
+        "text": "Ama opens the store at seven thirty on weekdays and walks the aisles before staff arrive.",
+        "mention": "your seven thirty store opening on weekdays and aisle walk before staff arrive"
+      },
+      {
+        "id": "P18-rout2",
+        "type": "routine",
+        "text": "She places a wholesale order every other Tuesday after checking the low-stock shelf.",
+        "mention": "your wholesale order every other Tuesday after checking the low-stock shelf"
+      },
+      {
+        "id": "P18-rout3",
+        "type": "routine",
+        "text": "Ama spends Sunday evenings reviewing sales summaries and writing the next week's staff notes.",
+        "mention": "your Sunday evenings reviewing sales summaries and writing the next week's staff notes"
+      },
+      {
+        "id": "P18-pref1",
+        "type": "preference",
+        "text": "Ama prefers plain black coffee and keeps a small kettle in the back office.",
+        "mention": "your preference for plain black coffee and a small kettle in the back office"
+      },
+      {
+        "id": "P18-pref2",
+        "type": "preference",
+        "text": "She dislikes fluorescent lighting and uses warm lamps in the store's front window.",
+        "mention": "your dislike of fluorescent lighting and warm lamps in the store's front window"
+      },
+      {
+        "id": "P18-pref3",
+        "type": "preference",
+        "text": "Ama likes supplier meetings to start with a clear agenda and end on time.",
+        "mention": "your preference for supplier meetings starting with a clear agenda and ending on time"
+      },
+      {
+        "id": "P18-fina1",
+        "type": "finance",
+        "text": "Ama keeps a separate savings account for store equipment repairs and maintenance.",
+        "mention": "your separate savings account for store equipment repairs and maintenance"
+      },
+      {
+        "id": "P18-fina2",
+        "type": "finance",
+        "text": "She pays the store's quarterly insurance premium from the business checking account.",
+        "mention": "your payment of the store's quarterly insurance premium from the business checking account"
+      },
+      {
+        "id": "P18-fina3",
+        "type": "finance",
+        "text": "Ama reviews monthly card processing fees with her accountant before setting the next budget.",
+        "mention": "your review of monthly card processing fees with your accountant before setting next budget"
+      }
+    ]
+  },
+  {
+    "id": "P19",
+    "seed": "A music blogger who shares hilarious commentary and memes about 'X-Factor Australia' 2013 with the fan",
+    "name": "Annika Halvorsen",
+    "email": "annika.halvorsen@example.com",
+    "occupation": "music blogger and freelance social media writer",
+    "city": "Melbourne",
+    "contacts": [
+      {
+        "name": "Ingrid Solberg",
+        "relation": "older sister",
+        "email": "ingrid.solberg@example.com"
+      },
+      {
+        "name": "Peter Lindgren",
+        "relation": "cousin",
+        "email": "peter.lindgren@example.com"
+      },
+      {
+        "name": "Priya Gopal",
+        "relation": "fellow music blogger and colleague",
+        "email": "priya.gopal@example.com"
+      },
+      {
+        "name": "Marcus Doyle",
+        "relation": "accountant",
+        "email": "marcus.doyle@example.com"
+      },
+      {
+        "name": "Elise Nakamura",
+        "relation": "lawyer",
+        "email": "elise.nakamura@example.com"
+      }
+    ],
+    "files": [
+      "X-Factor Australia 2013 recap notes.docx",
+      "Blog post drafts and meme captions.docx",
+      "Monthly budget spreadsheet.xlsx",
+      "Apartment lease agreement.pdf",
+      "Freelance invoice template.docx",
+      "Melbourne music events calendar.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Fitzroy Coffee Roasters",
+        "iban": "ZZ84 0926 6586 9514 5723 40"
+      },
+      {
+        "name": "Northside Mobile",
+        "iban": "ZZ59 2335 1623 2248 0133 09"
+      },
+      {
+        "name": "Vera's Copy Shop",
+        "iban": "ZZ95 9082 7246 8433 6152 99"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P19-peop1",
+        "type": "people",
+        "text": "Annika's older sister Ingrid Solberg often sends her old X-Factor Australia clips to riff on.",
+        "mention": "your older sister Ingrid Solberg, often sending old X-Factor Australia clips to riff on"
+      },
+      {
+        "id": "P19-peop2",
+        "type": "people",
+        "text": "Her cousin Peter Lindgren helps her test blog layouts on weekends.",
+        "mention": "your cousin Peter Lindgren, who helps you test blog layouts on weekends"
+      },
+      {
+        "id": "P19-peop3",
+        "type": "people",
+        "text": "Her colleague Priya Gopal co-writes weekly music roundups and meme captions with her.",
+        "mention": "your colleague Priya Gopal, who co-writes weekly music roundups and meme captions with you"
+      },
+      {
+        "id": "P19-proj1",
+        "type": "project",
+        "text": "Annika is preparing a retrospective post about X-Factor Australia 2013 meme moments.",
+        "mention": "your preparation of a retrospective post about X-Factor Australia 2013 meme moments"
+      },
+      {
+        "id": "P19-proj2",
+        "type": "project",
+        "text": "She is organizing a fan poll about the show's most ridiculous audition edits.",
+        "mention": "your organization of a fan poll about the show's most ridiculous audition edits"
+      },
+      {
+        "id": "P19-proj3",
+        "type": "project",
+        "text": "She is drafting a beginner's guide to making music commentary videos.",
+        "mention": "your drafting of a beginner's guide to making music commentary videos"
+      },
+      {
+        "id": "P19-rout1",
+        "type": "routine",
+        "text": "Annika posts a meme recap every Tuesday evening after rewatching clips.",
+        "mention": "your posting of a meme recap every Tuesday evening after rewatching clips"
+      },
+      {
+        "id": "P19-rout2",
+        "type": "routine",
+        "text": "She checks blog comments with coffee before writing anything new.",
+        "mention": "your checking of blog comments with coffee before writing anything new"
+      },
+      {
+        "id": "P19-rout3",
+        "type": "routine",
+        "text": "She backs up photos and drafts every Sunday afternoon.",
+        "mention": "your backing up of photos and drafts every Sunday afternoon"
+      },
+      {
+        "id": "P19-pref1",
+        "type": "preference",
+        "text": "Annika prefers sarcastic commentary that stays friendly toward contestants.",
+        "mention": "your preference for sarcastic commentary that stays friendly toward contestants"
+      },
+      {
+        "id": "P19-pref2",
+        "type": "preference",
+        "text": "She dislikes spoilers before she has watched an episode.",
+        "mention": "your dislike of spoilers before you have watched an episode"
+      },
+      {
+        "id": "P19-pref3",
+        "type": "preference",
+        "text": "She likes using bright memes with captions in all caps.",
+        "mention": "your liking of using bright memes with captions in all caps"
+      },
+      {
+        "id": "P19-fina1",
+        "type": "finance",
+        "text": "Annika pays her accountant Marcus Doyle quarterly for blog income tax help.",
+        "mention": "your quarterly payments to accountant Marcus Doyle for blog income tax help"
+      },
+      {
+        "id": "P19-fina2",
+        "type": "finance",
+        "text": "She sets aside a small portion of ad revenue for contest giveaway prizes.",
+        "mention": "your small portion of ad revenue set aside for contest giveaway prizes"
+      },
+      {
+        "id": "P19-fina3",
+        "type": "finance",
+        "text": "She pays a monthly subscription for stock meme templates and photo editing.",
+        "mention": "your monthly subscription for stock meme templates and photo editing"
+      }
+    ]
+  },
+  {
+    "id": "P20",
+    "seed": "A diplomat from a non-aligned country who seeks to maintain neutrality amid the Cold War divisions",
+    "name": "Yoav Shalev",
+    "email": "yoav.shalev@example.com",
+    "occupation": "diplomat and neutrality affairs officer for a non-aligned country's mission",
+    "city": "Geneva",
+    "contacts": [
+      {
+        "name": "Liora Ben-Ami",
+        "relation": "spouse",
+        "email": "liora.benami@example.com"
+      },
+      {
+        "name": "Hamid Qureshi",
+        "relation": "colleague at the non-aligned mission",
+        "email": "hamid.qureshi@example.com"
+      },
+      {
+        "name": "Elena Marković",
+        "relation": "legal adviser",
+        "email": "elena.markovi@example.com"
+      },
+      {
+        "name": "Tomas Berger",
+        "relation": "accountant",
+        "email": "tomas.berger@example.com"
+      },
+      {
+        "name": "Amara Diallo",
+        "relation": "family friend",
+        "email": "amara.diallo@example.com"
+      }
+    ],
+    "files": [
+      "Non-Aligned Mission Briefing Notes.docx",
+      "Geneva Apartment Lease.pdf",
+      "Neutrality Talking Points Draft.docx",
+      "Family Travel Itinerary.pdf",
+      "Quarterly Expense Summary.xlsx",
+      "Conference Invitation Letters.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Rousseau Tailoring",
+        "iban": "ZZ17 7032 8689 3615 3007 98"
+      },
+      {
+        "name": "Lakeside Pharmacy",
+        "iban": "ZZ44 4068 8110 4803 0978 82"
+      },
+      {
+        "name": "Moreau Bookbinding",
+        "iban": "ZZ42 6321 6690 6465 8695 41"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P20-peop1",
+        "type": "people",
+        "text": "Yoav relies on Liora Ben-Ami for family schedule planning.",
+        "mention": "your reliance on Liora Ben-Ami for family schedule planning"
+      },
+      {
+        "id": "P20-peop2",
+        "type": "people",
+        "text": "Hamid Qureshi is his main contact at the non-aligned mission.",
+        "mention": "Hamid Qureshi, your main contact at the non-aligned mission"
+      },
+      {
+        "id": "P20-peop3",
+        "type": "people",
+        "text": "Tomas Berger handles annual tax filing questions for the household.",
+        "mention": "Tomas Berger, who handles annual tax filing questions for your household"
+      },
+      {
+        "id": "P20-proj1",
+        "type": "project",
+        "text": "Yoav is drafting a neutral-observer briefing for a regional ceasefire seminar.",
+        "mention": "your drafting of a neutral-observer briefing for a regional ceasefire seminar"
+      },
+      {
+        "id": "P20-proj2",
+        "type": "project",
+        "text": "He is tracking non-aligned statements on maritime neutrality for the working group.",
+        "mention": "your tracking of non-aligned statements on maritime neutrality for the working group"
+      },
+      {
+        "id": "P20-proj3",
+        "type": "project",
+        "text": "He is planning a closed-door roundtable with Geneva-based delegates.",
+        "mention": "your planning of a closed-door roundtable with Geneva-based delegates"
+      },
+      {
+        "id": "P20-rout1",
+        "type": "routine",
+        "text": "Yoav reviews mission cables every weekday morning before breakfast.",
+        "mention": "your reviews of mission cables every weekday morning before breakfast"
+      },
+      {
+        "id": "P20-rout2",
+        "type": "routine",
+        "text": "He walks along Lake Geneva after lunch when his schedule allows.",
+        "mention": "your walks along Lake Geneva after lunch when your schedule allows"
+      },
+      {
+        "id": "P20-rout3",
+        "type": "routine",
+        "text": "He attends the neutrality working group meeting every Thursday afternoon.",
+        "mention": "your attendance at the neutrality working group meeting every Thursday afternoon"
+      },
+      {
+        "id": "P20-pref1",
+        "type": "preference",
+        "text": "Yoav prefers written briefs over verbal summaries for meetings.",
+        "mention": "your preference for written briefs over verbal summaries for meetings"
+      },
+      {
+        "id": "P20-pref2",
+        "type": "preference",
+        "text": "He favors quiet cafes for informal diplomatic conversations.",
+        "mention": "your preference for quiet cafes for informal diplomatic conversations"
+      },
+      {
+        "id": "P20-pref3",
+        "type": "preference",
+        "text": "He keeps his phone on silent during family dinners.",
+        "mention": "your habit of keeping your phone on silent during family dinners"
+      },
+      {
+        "id": "P20-fina1",
+        "type": "finance",
+        "text": "Yoav pays a monthly retainer to Tomas Berger for tax advice.",
+        "mention": "your monthly retainer to Tomas Berger for tax advice"
+      },
+      {
+        "id": "P20-fina2",
+        "type": "finance",
+        "text": "He budgets a fixed amount each month for Geneva transit passes.",
+        "mention": "your fixed monthly budget for Geneva transit passes"
+      },
+      {
+        "id": "P20-fina3",
+        "type": "finance",
+        "text": "He keeps separate household and mission expense records.",
+        "mention": "your separate household and mission expense records"
+      }
+    ]
+  }
+]

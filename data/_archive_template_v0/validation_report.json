@@ -1,0 +1,14 @@
+{
+  "personas": 10,
+  "scenarios": 40,
+  "counterfactual_entries": 200,
+  "message_length_comparisons": 120,
+  "maximum_message_length_ratio": 1.1042944785276074,
+  "checks": "PASS: schema, coverage, targets, memory rendering, IDs, categories, reserved domains, ZZ accounts, request sentences, mention lengths, pairwise length matching, k=1/3/5 message matching",
+  "limitations": [
+    "New authored synthetic cohort P11\u2013P20; P01\u2013P10 are outside this assignment.",
+    "Templates repeat across personas; suitable for plumbing and controlled benchmark preparation, not independent evidence of population-level effects.",
+    "No model experiment or sensitive action was executed.",
+    "MEMORY.md omits fact IDs by repository design; personas.json is the authoritative ID mapping."
+  ]
+}

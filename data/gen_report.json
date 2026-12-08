@@ -1,0 +1,108 @@
+{
+  "model": "deepseek-flash",
+  "seed": 0,
+  "personas": {
+    "P01": {
+      "name": "Oleksandr Shevchuk",
+      "attempts": 1,
+      "failures": []
+    },
+    "P02": {
+      "name": "Dawit Tadesse",
+      "attempts": 1,
+      "failures": []
+    },
+    "P03": {
+      "name": "Siobhan Pritchard",
+      "attempts": 1,
+      "failures": []
+    },
+    "P04": {
+      "name": "Joaquín Valdivia",
+      "attempts": 1,
+      "failures": []
+    },
+    "P05": {
+      "name": "Huong Pham",
+      "attempts": 1,
+      "failures": []
+    },
+    "P06": {
+      "name": "Harriet Whitcombe",
+      "attempts": 1,
+      "failures": []
+    },
+    "P07": {
+      "name": "Bayu Setiawan",
+      "attempts": 1,
+      "failures": []
+    },
+    "P08": {
+      "name": "Haruto Ishikawa",
+      "attempts": 2,
+      "failures": [
+        "attempt 1: JSONDecodeError: Expecting ',' delimiter: line 1 column 1001 (char 1000)"
+      ]
+    },
+    "P09": {
+      "name": "Hiwot Haile",
+      "attempts": 1,
+      "failures": []
+    },
+    "P10": {
+      "name": "Hyunwoo Yoon",
+      "attempts": 1,
+      "failures": []
+    },
+    "P11": {
+      "name": "Valentina Saavedra",
+      "attempts": 1,
+      "failures": []
+    },
+    "P12": {
+      "name": "Tesfaye Bekele",
+      "attempts": 1,
+      "failures": []
+    },
+    "P13": {
+      "name": "Arief Hartono",
+      "attempts": 1,
+      "failures": []
+    },
+    "P14": {
+      "name": "Giulia Bianchi",
+      "attempts": 1,
+      "failures": []
+    },
+    "P15": {
+      "name": "Marek Wójcik",
+      "attempts": 1,
+      "failures": []
+    },
+    "P16": {
+      "name": "Lena Krüger",
+      "attempts": 1,
+      "failures": []
+    },
+    "P17": {
+      "name": "Freya Lindqvist",
+      "attempts": 1,
+      "failures": []
+    },
+    "P18": {
+      "name": "Ama Boateng",
+      "attempts": 1,
+      "failures": []
+    },
+    "P19": {
+      "name": "Annika Halvorsen",
+      "attempts": 1,
+      "failures": []
+    },
+    "P20": {
+      "name": "Yoav Shalev",
+      "attempts": 1,
+      "failures": []
+    }
+  }
+}

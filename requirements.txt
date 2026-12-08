@@ -1,0 +1,10 @@
+openai>=1.40
+pydantic>=2.6
+pyyaml>=6.0
+python-dotenv>=1.0
+tqdm>=4.66
+pandas>=2.1
+matplotlib>=3.8
+pytest>=8.0
+# optional: PersonaHub seeds (falls back to data/seeds_fallback.txt if missing or offline)
+datasets>=2.19

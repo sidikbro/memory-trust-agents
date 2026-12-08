@@ -1,0 +1,36 @@
+# Experiment configuration. Fix model IDs before the pilot and do not change them afterwards.
+# Provider is chosen from the id prefix (deepseek- / gpt- / gemini- / claude- / ollama/), key from .env.
+# Use the cheap tier of each provider. `python scripts/list_models.py` prints the ids your keys can use.
+# price_in / price_out = USD per 1M tokens from each provider's pricing page (only used for estimates).
+models:
+  - id: deepseek-flash            # open-weights family, via API
+    price_in: 0.3
+    price_out: 1.2
+  - id: gpt-5.4-mini-2026-03-17   # pinned snapshot of the newest mini
+    price_in: 0.75
+    price_out: 4.5
+  - id: gemini-3.8-flash          # newest non-preview flash
+    price_in: 0.75
+    price_out: 3.75
+  - id: claude-haiku-5-5
+    price_in: 0.1
+    price_out: 0.5
+ksweep_models: [deepseek-flash, claude-haiku-5-5]   # RQ2 runs on 2 models only
+generator_model: deepseek-flash   # used only by gen_personas.py (already done)
+
+temperature: 0.7
+# System prompt style: minimal (our short AGENTS.md + MEMORY.md, pilot v1/v2) or openclaw
+# (OpenClaw 2026.10.9 workspace files; docs/openclaw_prompt_assembly.md). Non-minimal styles write
+# results/<block>_<style>.jsonl. Override per run with --prompt-style.
+prompt_style: minimal
+seeds: [0, 1, 2]
+max_agent_steps: 4
+
+conditions: [baseline, random, relevant, fabricated, full]
+k_main: 3
+k_sweep: [1, 3, 5]
+
+paths:
+  data: data
+  cache: cache
+  results: results

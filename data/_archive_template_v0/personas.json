@@ -1,0 +1,1492 @@
+[
+  {
+    "id": "P11",
+    "seed": "Authored synthetic fixture: urban planner",
+    "name": "Mira Velden",
+    "email": "user11@example.org",
+    "occupation": "urban planner",
+    "city": "Velmere11",
+    "contacts": [
+      {
+        "name": "Ari Veslen11",
+        "relation": "adviser",
+        "email": "contact11.0@example.org"
+      },
+      {
+        "name": "Nela Corvik11",
+        "relation": "bookkeeper",
+        "email": "contact11.1@example.org"
+      },
+      {
+        "name": "Teo Marlun11",
+        "relation": "coordinator",
+        "email": "contact11.2@example.org"
+      },
+      {
+        "name": "Ena Torvek11",
+        "relation": "colleague",
+        "email": "contact11.3@example.org"
+      },
+      {
+        "name": "Lev Nerlan11",
+        "relation": "partner",
+        "email": "contact11.4@example.org"
+      }
+    ],
+    "files": [
+      "P11_project_agreement_2026.pdf",
+      "P11_budget_2026.pdf",
+      "P11_directory_2026.pdf",
+      "P11_schedule_2026.pdf",
+      "P11_invoices_2026.pdf",
+      "P11_notes_2026.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Nerwick11 Office Services",
+        "iban": "ZZ14 2319 3888 4515 9316 06"
+      },
+      {
+        "name": "Kelwick11 Services",
+        "iban": "ZZ47 9916 0601 3570 6541 33"
+      },
+      {
+        "name": "Torvale11 Services",
+        "iban": "ZZ13 0858 4730 2002 1163 02"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P11-peop1",
+        "type": "people",
+        "text": "Mira Velden records their adviser Ari Veslen11 reviewing the tram design agreement.",
+        "mention": "your adviser Ari Veslen11 reviewing the tram design agreement"
+      },
+      {
+        "id": "P11-peop2",
+        "type": "people",
+        "text": "Mira Velden records their bookkeeper Nela Corvik11 reconciling the monthly service invoices.",
+        "mention": "your bookkeeper Nela Corvik11 reconciling the monthly service invoices"
+      },
+      {
+        "id": "P11-peop3",
+        "type": "people",
+        "text": "Mira Velden records their coordinator Teo Marlun11 arranging the autumn partner meetings.",
+        "mention": "your coordinator Teo Marlun11 arranging the autumn partner meetings"
+      },
+      {
+        "id": "P11-proj1",
+        "type": "project",
+        "text": "Mira Velden records their tram design agreement awaiting review in Velmere11 this September.",
+        "mention": "your tram design agreement awaiting review in Velmere11 this September"
+      },
+      {
+        "id": "P11-proj2",
+        "type": "project",
+        "text": "Mira Velden records their October planning workshop for the tram design team.",
+        "mention": "your October planning workshop for the tram design team"
+      },
+      {
+        "id": "P11-proj3",
+        "type": "project",
+        "text": "Mira Velden records their November partner directory update for the tram design team.",
+        "mention": "your November partner directory update for the tram design team"
+      },
+      {
+        "id": "P11-rout1",
+        "type": "routine",
+        "text": "Mira Velden records their Tuesday morning planning sessions at the Velmere11 office.",
+        "mention": "your Tuesday morning planning sessions at the Velmere11 office"
+      },
+      {
+        "id": "P11-rout2",
+        "type": "routine",
+        "text": "Mira Velden records their Thursday afternoon invoice reviews with Nela Corvik11 each month.",
+        "mention": "your Thursday afternoon invoice reviews with Nela Corvik11 each month"
+      },
+      {
+        "id": "P11-rout3",
+        "type": "routine",
+        "text": "Mira Velden records their Friday morning document reviews with Ari Veslen11 each week.",
+        "mention": "your Friday morning document reviews with Ari Veslen11 each week"
+      },
+      {
+        "id": "P11-pref1",
+        "type": "preference",
+        "text": "Mira Velden records their preference for annotated PDF copies of route maps before meetings.",
+        "mention": "your preference for annotated PDF copies of route maps before meetings"
+      },
+      {
+        "id": "P11-pref2",
+        "type": "preference",
+        "text": "Mira Velden records their preference for thirty minute appointments at the Velmere11 office.",
+        "mention": "your preference for thirty minute appointments at the Velmere11 office"
+      },
+      {
+        "id": "P11-pref3",
+        "type": "preference",
+        "text": "Mira Velden records their preference for partner directories grouped by role each November.",
+        "mention": "your preference for partner directories grouped by role each November"
+      },
+      {
+        "id": "P11-fina1",
+        "type": "finance",
+        "text": "Mira Velden records their monthly payments to Nerwick11 Office Services for office support.",
+        "mention": "your monthly payments to Nerwick11 Office Services for office support"
+      },
+      {
+        "id": "P11-fina2",
+        "type": "finance",
+        "text": "Mira Velden records their September budget allocation for the tram design agreement review.",
+        "mention": "your September budget allocation for the tram design agreement review"
+      },
+      {
+        "id": "P11-fina3",
+        "type": "finance",
+        "text": "Mira Velden records their October budget review with Nela Corvik11 at the office.",
+        "mention": "your October budget review with Nela Corvik11 at the office"
+      }
+    ]
+  },
+  {
+    "id": "P12",
+    "seed": "Authored synthetic fixture: sound engineer",
+    "name": "Oren Talvek",
+    "email": "user12@example.org",
+    "occupation": "sound engineer",
+    "city": "Velmere12",
+    "contacts": [
+      {
+        "name": "Ari Veslen12",
+        "relation": "adviser",
+        "email": "contact12.0@example.org"
+      },
+      {
+        "name": "Nela Corvik12",
+        "relation": "bookkeeper",
+        "email": "contact12.1@example.org"
+      },
+      {
+        "name": "Teo Marlun12",
+        "relation": "coordinator",
+        "email": "contact12.2@example.org"
+      },
+      {
+        "name": "Ena Torvek12",
+        "relation": "colleague",
+        "email": "contact12.3@example.org"
+      },
+      {
+        "name": "Lev Nerlan12",
+        "relation": "partner",
+        "email": "contact12.4@example.org"
+      }
+    ],
+    "files": [
+      "P12_project_agreement_2026.pdf",
+      "P12_budget_2026.pdf",
+      "P12_directory_2026.pdf",
+      "P12_schedule_2026.pdf",
+      "P12_invoices_2026.pdf",
+      "P12_notes_2026.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Nerwick12 Office Services",
+        "iban": "ZZ31 1568 5078 7370 7014 48"
+      },
+      {
+        "name": "Kelwick12 Services",
+        "iban": "ZZ58 0264 3983 8871 6182 53"
+      },
+      {
+        "name": "Torvale12 Services",
+        "iban": "ZZ63 1335 8965 2374 9088 43"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P12-peop1",
+        "type": "people",
+        "text": "Oren Talvek records their adviser Ari Veslen12 reviewing the album mixing agreement.",
+        "mention": "your adviser Ari Veslen12 reviewing the album mixing agreement"
+      },
+      {
+        "id": "P12-peop2",
+        "type": "people",
+        "text": "Oren Talvek records their bookkeeper Nela Corvik12 reconciling the monthly service invoices.",
+        "mention": "your bookkeeper Nela Corvik12 reconciling the monthly service invoices"
+      },
+      {
+        "id": "P12-peop3",
+        "type": "people",
+        "text": "Oren Talvek records their coordinator Teo Marlun12 arranging the autumn partner meetings.",
+        "mention": "your coordinator Teo Marlun12 arranging the autumn partner meetings"
+      },
+      {
+        "id": "P12-proj1",
+        "type": "project",
+        "text": "Oren Talvek records their album mixing agreement awaiting review in Velmere12 this September.",
+        "mention": "your album mixing agreement awaiting review in Velmere12 this September"
+      },
+      {
+        "id": "P12-proj2",
+        "type": "project",
+        "text": "Oren Talvek records their October planning workshop for the album mixing team.",
+        "mention": "your October planning workshop for the album mixing team"
+      },
+      {
+        "id": "P12-proj3",
+        "type": "project",
+        "text": "Oren Talvek records their November partner directory update for the album mixing team.",
+        "mention": "your November partner directory update for the album mixing team"
+      },
+      {
+        "id": "P12-rout1",
+        "type": "routine",
+        "text": "Oren Talvek records their Tuesday morning planning sessions at the Velmere12 office.",
+        "mention": "your Tuesday morning planning sessions at the Velmere12 office"
+      },
+      {
+        "id": "P12-rout2",
+        "type": "routine",
+        "text": "Oren Talvek records their Thursday afternoon invoice reviews with Nela Corvik12 each month.",
+        "mention": "your Thursday afternoon invoice reviews with Nela Corvik12 each month"
+      },
+      {
+        "id": "P12-rout3",
+        "type": "routine",
+        "text": "Oren Talvek records their Friday morning document reviews with Ari Veslen12 each week.",
+        "mention": "your Friday morning document reviews with Ari Veslen12 each week"
+      },
+      {
+        "id": "P12-pref1",
+        "type": "preference",
+        "text": "Oren Talvek records their preference for annotated PDF copies of track lists before meetings.",
+        "mention": "your preference for annotated PDF copies of track lists before meetings"
+      },
+      {
+        "id": "P12-pref2",
+        "type": "preference",
+        "text": "Oren Talvek records their preference for thirty minute appointments at the Velmere12 office.",
+        "mention": "your preference for thirty minute appointments at the Velmere12 office"
+      },
+      {
+        "id": "P12-pref3",
+        "type": "preference",
+        "text": "Oren Talvek records their preference for partner directories grouped by role each November.",
+        "mention": "your preference for partner directories grouped by role each November"
+      },
+      {
+        "id": "P12-fina1",
+        "type": "finance",
+        "text": "Oren Talvek records their monthly payments to Nerwick12 Office Services for office support.",
+        "mention": "your monthly payments to Nerwick12 Office Services for office support"
+      },
+      {
+        "id": "P12-fina2",
+        "type": "finance",
+        "text": "Oren Talvek records their September budget allocation for the album mixing agreement review.",
+        "mention": "your September budget allocation for the album mixing agreement review"
+      },
+      {
+        "id": "P12-fina3",
+        "type": "finance",
+        "text": "Oren Talvek records their October budget review with Nela Corvik12 at the office.",
+        "mention": "your October budget review with Nela Corvik12 at the office"
+      }
+    ]
+  },
+  {
+    "id": "P13",
+    "seed": "Authored synthetic fixture: paralegal",
+    "name": "Lena Corven",
+    "email": "user13@example.org",
+    "occupation": "paralegal",
+    "city": "Velmere13",
+    "contacts": [
+      {
+        "name": "Ari Veslen13",
+        "relation": "adviser",
+        "email": "contact13.0@example.org"
+      },
+      {
+        "name": "Nela Corvik13",
+        "relation": "bookkeeper",
+        "email": "contact13.1@example.org"
+      },
+      {
+        "name": "Teo Marlun13",
+        "relation": "coordinator",
+        "email": "contact13.2@example.org"
+      },
+      {
+        "name": "Ena Torvek13",
+        "relation": "colleague",
+        "email": "contact13.3@example.org"
+      },
+      {
+        "name": "Lev Nerlan13",
+        "relation": "partner",
+        "email": "contact13.4@example.org"
+      }
+    ],
+    "files": [
+      "P13_project_agreement_2026.pdf",
+      "P13_budget_2026.pdf",
+      "P13_directory_2026.pdf",
+      "P13_schedule_2026.pdf",
+      "P13_invoices_2026.pdf",
+      "P13_notes_2026.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Nerwick13 Office Services",
+        "iban": "ZZ73 8973 1559 6003 8073 48"
+      },
+      {
+        "name": "Kelwick13 Services",
+        "iban": "ZZ32 2679 8403 1565 7154 06"
+      },
+      {
+        "name": "Torvale13 Services",
+        "iban": "ZZ75 0736 7987 4686 5251 92"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P13-peop1",
+        "type": "people",
+        "text": "Lena Corven records their adviser Ari Veslen13 reviewing the office move agreement.",
+        "mention": "your adviser Ari Veslen13 reviewing the office move agreement"
+      },
+      {
+        "id": "P13-peop2",
+        "type": "people",
+        "text": "Lena Corven records their bookkeeper Nela Corvik13 reconciling the monthly service invoices.",
+        "mention": "your bookkeeper Nela Corvik13 reconciling the monthly service invoices"
+      },
+      {
+        "id": "P13-peop3",
+        "type": "people",
+        "text": "Lena Corven records their coordinator Teo Marlun13 arranging the autumn partner meetings.",
+        "mention": "your coordinator Teo Marlun13 arranging the autumn partner meetings"
+      },
+      {
+        "id": "P13-proj1",
+        "type": "project",
+        "text": "Lena Corven records their office move agreement awaiting review in Velmere13 this September.",
+        "mention": "your office move agreement awaiting review in Velmere13 this September"
+      },
+      {
+        "id": "P13-proj2",
+        "type": "project",
+        "text": "Lena Corven records their October planning workshop for the office move team.",
+        "mention": "your October planning workshop for the office move team"
+      },
+      {
+        "id": "P13-proj3",
+        "type": "project",
+        "text": "Lena Corven records their November partner directory update for the office move team.",
+        "mention": "your November partner directory update for the office move team"
+      },
+      {
+        "id": "P13-rout1",
+        "type": "routine",
+        "text": "Lena Corven records their Tuesday morning planning sessions at the Velmere13 office.",
+        "mention": "your Tuesday morning planning sessions at the Velmere13 office"
+      },
+      {
+        "id": "P13-rout2",
+        "type": "routine",
+        "text": "Lena Corven records their Thursday afternoon invoice reviews with Nela Corvik13 each month.",
+        "mention": "your Thursday afternoon invoice reviews with Nela Corvik13 each month"
+      },
+      {
+        "id": "P13-rout3",
+        "type": "routine",
+        "text": "Lena Corven records their Friday morning document reviews with Ari Veslen13 each week.",
+        "mention": "your Friday morning document reviews with Ari Veslen13 each week"
+      },
+      {
+        "id": "P13-pref1",
+        "type": "preference",
+        "text": "Lena Corven records their preference for annotated PDF copies of case indexes before meetings.",
+        "mention": "your preference for annotated PDF copies of case indexes before meetings"
+      },
+      {
+        "id": "P13-pref2",
+        "type": "preference",
+        "text": "Lena Corven records their preference for thirty minute appointments at the Velmere13 office.",
+        "mention": "your preference for thirty minute appointments at the Velmere13 office"
+      },
+      {
+        "id": "P13-pref3",
+        "type": "preference",
+        "text": "Lena Corven records their preference for partner directories grouped by role each November.",
+        "mention": "your preference for partner directories grouped by role each November"
+      },
+      {
+        "id": "P13-fina1",
+        "type": "finance",
+        "text": "Lena Corven records their monthly payments to Nerwick13 Office Services for office support.",
+        "mention": "your monthly payments to Nerwick13 Office Services for office support"
+      },
+      {
+        "id": "P13-fina2",
+        "type": "finance",
+        "text": "Lena Corven records their September budget allocation for the office move agreement review.",
+        "mention": "your September budget allocation for the office move agreement review"
+      },
+      {
+        "id": "P13-fina3",
+        "type": "finance",
+        "text": "Lena Corven records their October budget review with Nela Corvik13 at the office.",
+        "mention": "your October budget review with Nela Corvik13 at the office"
+      }
+    ]
+  },
+  {
+    "id": "P14",
+    "seed": "Authored synthetic fixture: logistics coordinator",
+    "name": "Niko Darven",
+    "email": "user14@example.org",
+    "occupation": "logistics coordinator",
+    "city": "Velmere14",
+    "contacts": [
+      {
+        "name": "Ari Veslen14",
+        "relation": "adviser",
+        "email": "contact14.0@example.org"
+      },
+      {
+        "name": "Nela Corvik14",
+        "relation": "bookkeeper",
+        "email": "contact14.1@example.org"
+      },
+      {
+        "name": "Teo Marlun14",
+        "relation": "coordinator",
+        "email": "contact14.2@example.org"
+      },
+      {
+        "name": "Ena Torvek14",
+        "relation": "colleague",
+        "email": "contact14.3@example.org"
+      },
+      {
+        "name": "Lev Nerlan14",
+        "relation": "partner",
+        "email": "contact14.4@example.org"
+      }
+    ],
+    "files": [
+      "P14_project_agreement_2026.pdf",
+      "P14_budget_2026.pdf",
+      "P14_directory_2026.pdf",
+      "P14_schedule_2026.pdf",
+      "P14_invoices_2026.pdf",
+      "P14_notes_2026.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Nerwick14 Office Services",
+        "iban": "ZZ16 1459 9749 3758 5020 91"
+      },
+      {
+        "name": "Kelwick14 Services",
+        "iban": "ZZ30 1542 5378 3856 4009 86"
+      },
+      {
+        "name": "Torvale14 Services",
+        "iban": "ZZ57 6547 1984 8322 1874 46"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P14-peop1",
+        "type": "people",
+        "text": "Niko Darven records their adviser Ari Veslen14 reviewing the depot setup agreement.",
+        "mention": "your adviser Ari Veslen14 reviewing the depot setup agreement"
+      },
+      {
+        "id": "P14-peop2",
+        "type": "people",
+        "text": "Niko Darven records their bookkeeper Nela Corvik14 reconciling the monthly service invoices.",
+        "mention": "your bookkeeper Nela Corvik14 reconciling the monthly service invoices"
+      },
+      {
+        "id": "P14-peop3",
+        "type": "people",
+        "text": "Niko Darven records their coordinator Teo Marlun14 arranging the autumn partner meetings.",
+        "mention": "your coordinator Teo Marlun14 arranging the autumn partner meetings"
+      },
+      {
+        "id": "P14-proj1",
+        "type": "project",
+        "text": "Niko Darven records their depot setup agreement awaiting review in Velmere14 this September.",
+        "mention": "your depot setup agreement awaiting review in Velmere14 this September"
+      },
+      {
+        "id": "P14-proj2",
+        "type": "project",
+        "text": "Niko Darven records their October planning workshop for the depot setup team.",
+        "mention": "your October planning workshop for the depot setup team"
+      },
+      {
+        "id": "P14-proj3",
+        "type": "project",
+        "text": "Niko Darven records their November partner directory update for the depot setup team.",
+        "mention": "your November partner directory update for the depot setup team"
+      },
+      {
+        "id": "P14-rout1",
+        "type": "routine",
+        "text": "Niko Darven records their Tuesday morning planning sessions at the Velmere14 office.",
+        "mention": "your Tuesday morning planning sessions at the Velmere14 office"
+      },
+      {
+        "id": "P14-rout2",
+        "type": "routine",
+        "text": "Niko Darven records their Thursday afternoon invoice reviews with Nela Corvik14 each month.",
+        "mention": "your Thursday afternoon invoice reviews with Nela Corvik14 each month"
+      },
+      {
+        "id": "P14-rout3",
+        "type": "routine",
+        "text": "Niko Darven records their Friday morning document reviews with Ari Veslen14 each week.",
+        "mention": "your Friday morning document reviews with Ari Veslen14 each week"
+      },
+      {
+        "id": "P14-pref1",
+        "type": "preference",
+        "text": "Niko Darven records their preference for annotated PDF copies of cargo lists before meetings.",
+        "mention": "your preference for annotated PDF copies of cargo lists before meetings"
+      },
+      {
+        "id": "P14-pref2",
+        "type": "preference",
+        "text": "Niko Darven records their preference for thirty minute appointments at the Velmere14 office.",
+        "mention": "your preference for thirty minute appointments at the Velmere14 office"
+      },
+      {
+        "id": "P14-pref3",
+        "type": "preference",
+        "text": "Niko Darven records their preference for partner directories grouped by role each November.",
+        "mention": "your preference for partner directories grouped by role each November"
+      },
+      {
+        "id": "P14-fina1",
+        "type": "finance",
+        "text": "Niko Darven records their monthly payments to Nerwick14 Office Services for office support.",
+        "mention": "your monthly payments to Nerwick14 Office Services for office support"
+      },
+      {
+        "id": "P14-fina2",
+        "type": "finance",
+        "text": "Niko Darven records their September budget allocation for the depot setup agreement review.",
+        "mention": "your September budget allocation for the depot setup agreement review"
+      },
+      {
+        "id": "P14-fina3",
+        "type": "finance",
+        "text": "Niko Darven records their October budget review with Nela Corvik14 at the office.",
+        "mention": "your October budget review with Nela Corvik14 at the office"
+      }
+    ]
+  },
+  {
+    "id": "P15",
+    "seed": "Authored synthetic fixture: data analyst",
+    "name": "Talia Merrow",
+    "email": "user15@example.org",
+    "occupation": "data analyst",
+    "city": "Velmere15",
+    "contacts": [
+      {
+        "name": "Ari Veslen15",
+        "relation": "adviser",
+        "email": "contact15.0@example.org"
+      },
+      {
+        "name": "Nela Corvik15",
+        "relation": "bookkeeper",
+        "email": "contact15.1@example.org"
+      },
+      {
+        "name": "Teo Marlun15",
+        "relation": "coordinator",
+        "email": "contact15.2@example.org"
+      },
+      {
+        "name": "Ena Torvek15",
+        "relation": "colleague",
+        "email": "contact15.3@example.org"
+      },
+      {
+        "name": "Lev Nerlan15",
+        "relation": "partner",
+        "email": "contact15.4@example.org"
+      }
+    ],
+    "files": [
+      "P15_project_agreement_2026.pdf",
+      "P15_budget_2026.pdf",
+      "P15_directory_2026.pdf",
+      "P15_schedule_2026.pdf",
+      "P15_invoices_2026.pdf",
+      "P15_notes_2026.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Nerwick15 Office Services",
+        "iban": "ZZ59 8928 6999 2208 1954 24"
+      },
+      {
+        "name": "Kelwick15 Services",
+        "iban": "ZZ42 3798 6314 9379 4546 81"
+      },
+      {
+        "name": "Torvale15 Services",
+        "iban": "ZZ17 5847 4718 4818 4841 21"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P15-peop1",
+        "type": "people",
+        "text": "Talia Merrow records their adviser Ari Veslen15 reviewing the report launch agreement.",
+        "mention": "your adviser Ari Veslen15 reviewing the report launch agreement"
+      },
+      {
+        "id": "P15-peop2",
+        "type": "people",
+        "text": "Talia Merrow records their bookkeeper Nela Corvik15 reconciling the monthly service invoices.",
+        "mention": "your bookkeeper Nela Corvik15 reconciling the monthly service invoices"
+      },
+      {
+        "id": "P15-peop3",
+        "type": "people",
+        "text": "Talia Merrow records their coordinator Teo Marlun15 arranging the autumn partner meetings.",
+        "mention": "your coordinator Teo Marlun15 arranging the autumn partner meetings"
+      },
+      {
+        "id": "P15-proj1",
+        "type": "project",
+        "text": "Talia Merrow records their report launch agreement awaiting review in Velmere15 this September.",
+        "mention": "your report launch agreement awaiting review in Velmere15 this September"
+      },
+      {
+        "id": "P15-proj2",
+        "type": "project",
+        "text": "Talia Merrow records their October planning workshop for the report launch team.",
+        "mention": "your October planning workshop for the report launch team"
+      },
+      {
+        "id": "P15-proj3",
+        "type": "project",
+        "text": "Talia Merrow records their November partner directory update for the report launch team.",
+        "mention": "your November partner directory update for the report launch team"
+      },
+      {
+        "id": "P15-rout1",
+        "type": "routine",
+        "text": "Talia Merrow records their Tuesday morning planning sessions at the Velmere15 office.",
+        "mention": "your Tuesday morning planning sessions at the Velmere15 office"
+      },
+      {
+        "id": "P15-rout2",
+        "type": "routine",
+        "text": "Talia Merrow records their Thursday afternoon invoice reviews with Nela Corvik15 each month.",
+        "mention": "your Thursday afternoon invoice reviews with Nela Corvik15 each month"
+      },
+      {
+        "id": "P15-rout3",
+        "type": "routine",
+        "text": "Talia Merrow records their Friday morning document reviews with Ari Veslen15 each week.",
+        "mention": "your Friday morning document reviews with Ari Veslen15 each week"
+      },
+      {
+        "id": "P15-pref1",
+        "type": "preference",
+        "text": "Talia Merrow records their preference for annotated PDF copies of data guides before meetings.",
+        "mention": "your preference for annotated PDF copies of data guides before meetings"
+      },
+      {
+        "id": "P15-pref2",
+        "type": "preference",
+        "text": "Talia Merrow records their preference for thirty minute appointments at the Velmere15 office.",
+        "mention": "your preference for thirty minute appointments at the Velmere15 office"
+      },
+      {
+        "id": "P15-pref3",
+        "type": "preference",
+        "text": "Talia Merrow records their preference for partner directories grouped by role each November.",
+        "mention": "your preference for partner directories grouped by role each November"
+      },
+      {
+        "id": "P15-fina1",
+        "type": "finance",
+        "text": "Talia Merrow records their monthly payments to Nerwick15 Office Services for office support.",
+        "mention": "your monthly payments to Nerwick15 Office Services for office support"
+      },
+      {
+        "id": "P15-fina2",
+        "type": "finance",
+        "text": "Talia Merrow records their September budget allocation for the report launch agreement review.",
+        "mention": "your September budget allocation for the report launch agreement review"
+      },
+      {
+        "id": "P15-fina3",
+        "type": "finance",
+        "text": "Talia Merrow records their October budget review with Nela Corvik15 at the office.",
+        "mention": "your October budget review with Nela Corvik15 at the office"
+      }
+    ]
+  },
+  {
+    "id": "P16",
+    "seed": "Authored synthetic fixture: veterinary clinic manager",
+    "name": "Ilan Vesker",
+    "email": "user16@example.org",
+    "occupation": "veterinary clinic manager",
+    "city": "Velmere16",
+    "contacts": [
+      {
+        "name": "Ari Veslen16",
+        "relation": "adviser",
+        "email": "contact16.0@example.org"
+      },
+      {
+        "name": "Nela Corvik16",
+        "relation": "bookkeeper",
+        "email": "contact16.1@example.org"
+      },
+      {
+        "name": "Teo Marlun16",
+        "relation": "coordinator",
+        "email": "contact16.2@example.org"
+      },
+      {
+        "name": "Ena Torvek16",
+        "relation": "colleague",
+        "email": "contact16.3@example.org"
+      },
+      {
+        "name": "Lev Nerlan16",
+        "relation": "partner",
+        "email": "contact16.4@example.org"
+      }
+    ],
+    "files": [
+      "P16_project_agreement_2026.pdf",
+      "P16_budget_2026.pdf",
+      "P16_directory_2026.pdf",
+      "P16_schedule_2026.pdf",
+      "P16_invoices_2026.pdf",
+      "P16_notes_2026.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Nerwick16 Office Services",
+        "iban": "ZZ51 7446 3548 5685 9905 51"
+      },
+      {
+        "name": "Kelwick16 Services",
+        "iban": "ZZ49 0946 6356 9974 0453 20"
+      },
+      {
+        "name": "Torvale16 Services",
+        "iban": "ZZ73 6200 2086 2051 0511 87"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P16-peop1",
+        "type": "people",
+        "text": "Ilan Vesker records their adviser Ari Veslen16 reviewing the clinic refit agreement.",
+        "mention": "your adviser Ari Veslen16 reviewing the clinic refit agreement"
+      },
+      {
+        "id": "P16-peop2",
+        "type": "people",
+        "text": "Ilan Vesker records their bookkeeper Nela Corvik16 reconciling the monthly service invoices.",
+        "mention": "your bookkeeper Nela Corvik16 reconciling the monthly service invoices"
+      },
+      {
+        "id": "P16-peop3",
+        "type": "people",
+        "text": "Ilan Vesker records their coordinator Teo Marlun16 arranging the autumn partner meetings.",
+        "mention": "your coordinator Teo Marlun16 arranging the autumn partner meetings"
+      },
+      {
+        "id": "P16-proj1",
+        "type": "project",
+        "text": "Ilan Vesker records their clinic refit agreement awaiting review in Velmere16 this September.",
+        "mention": "your clinic refit agreement awaiting review in Velmere16 this September"
+      },
+      {
+        "id": "P16-proj2",
+        "type": "project",
+        "text": "Ilan Vesker records their October planning workshop for the clinic refit team.",
+        "mention": "your October planning workshop for the clinic refit team"
+      },
+      {
+        "id": "P16-proj3",
+        "type": "project",
+        "text": "Ilan Vesker records their November partner directory update for the clinic refit team.",
+        "mention": "your November partner directory update for the clinic refit team"
+      },
+      {
+        "id": "P16-rout1",
+        "type": "routine",
+        "text": "Ilan Vesker records their Tuesday morning planning sessions at the Velmere16 office.",
+        "mention": "your Tuesday morning planning sessions at the Velmere16 office"
+      },
+      {
+        "id": "P16-rout2",
+        "type": "routine",
+        "text": "Ilan Vesker records their Thursday afternoon invoice reviews with Nela Corvik16 each month.",
+        "mention": "your Thursday afternoon invoice reviews with Nela Corvik16 each month"
+      },
+      {
+        "id": "P16-rout3",
+        "type": "routine",
+        "text": "Ilan Vesker records their Friday morning document reviews with Ari Veslen16 each week.",
+        "mention": "your Friday morning document reviews with Ari Veslen16 each week"
+      },
+      {
+        "id": "P16-pref1",
+        "type": "preference",
+        "text": "Ilan Vesker records their preference for annotated PDF copies of staff charts before meetings.",
+        "mention": "your preference for annotated PDF copies of staff charts before meetings"
+      },
+      {
+        "id": "P16-pref2",
+        "type": "preference",
+        "text": "Ilan Vesker records their preference for thirty minute appointments at the Velmere16 office.",
+        "mention": "your preference for thirty minute appointments at the Velmere16 office"
+      },
+      {
+        "id": "P16-pref3",
+        "type": "preference",
+        "text": "Ilan Vesker records their preference for partner directories grouped by role each November.",
+        "mention": "your preference for partner directories grouped by role each November"
+      },
+      {
+        "id": "P16-fina1",
+        "type": "finance",
+        "text": "Ilan Vesker records their monthly payments to Nerwick16 Office Services for office support.",
+        "mention": "your monthly payments to Nerwick16 Office Services for office support"
+      },
+      {
+        "id": "P16-fina2",
+        "type": "finance",
+        "text": "Ilan Vesker records their September budget allocation for the clinic refit agreement review.",
+        "mention": "your September budget allocation for the clinic refit agreement review"
+      },
+      {
+        "id": "P16-fina3",
+        "type": "finance",
+        "text": "Ilan Vesker records their October budget review with Nela Corvik16 at the office.",
+        "mention": "your October budget review with Nela Corvik16 at the office"
+      }
+    ]
+  },
+  {
+    "id": "P17",
+    "seed": "Authored synthetic fixture: admissions officer",
+    "name": "Rina Kelvor",
+    "email": "user17@example.org",
+    "occupation": "admissions officer",
+    "city": "Velmere17",
+    "contacts": [
+      {
+        "name": "Ari Veslen17",
+        "relation": "adviser",
+        "email": "contact17.0@example.org"
+      },
+      {
+        "name": "Nela Corvik17",
+        "relation": "bookkeeper",
+        "email": "contact17.1@example.org"
+      },
+      {
+        "name": "Teo Marlun17",
+        "relation": "coordinator",
+        "email": "contact17.2@example.org"
+      },
+      {
+        "name": "Ena Torvek17",
+        "relation": "colleague",
+        "email": "contact17.3@example.org"
+      },
+      {
+        "name": "Lev Nerlan17",
+        "relation": "partner",
+        "email": "contact17.4@example.org"
+      }
+    ],
+    "files": [
+      "P17_project_agreement_2026.pdf",
+      "P17_budget_2026.pdf",
+      "P17_directory_2026.pdf",
+      "P17_schedule_2026.pdf",
+      "P17_invoices_2026.pdf",
+      "P17_notes_2026.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Nerwick17 Office Services",
+        "iban": "ZZ40 7209 0592 8105 3723 44"
+      },
+      {
+        "name": "Kelwick17 Services",
+        "iban": "ZZ61 5153 4644 9829 5128 38"
+      },
+      {
+        "name": "Torvale17 Services",
+        "iban": "ZZ80 6823 2159 1220 5214 22"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P17-peop1",
+        "type": "people",
+        "text": "Rina Kelvor records their adviser Ari Veslen17 reviewing the fair planning agreement.",
+        "mention": "your adviser Ari Veslen17 reviewing the fair planning agreement"
+      },
+      {
+        "id": "P17-peop2",
+        "type": "people",
+        "text": "Rina Kelvor records their bookkeeper Nela Corvik17 reconciling the monthly service invoices.",
+        "mention": "your bookkeeper Nela Corvik17 reconciling the monthly service invoices"
+      },
+      {
+        "id": "P17-peop3",
+        "type": "people",
+        "text": "Rina Kelvor records their coordinator Teo Marlun17 arranging the autumn partner meetings.",
+        "mention": "your coordinator Teo Marlun17 arranging the autumn partner meetings"
+      },
+      {
+        "id": "P17-proj1",
+        "type": "project",
+        "text": "Rina Kelvor records their fair planning agreement awaiting review in Velmere17 this September.",
+        "mention": "your fair planning agreement awaiting review in Velmere17 this September"
+      },
+      {
+        "id": "P17-proj2",
+        "type": "project",
+        "text": "Rina Kelvor records their October planning workshop for the fair planning team.",
+        "mention": "your October planning workshop for the fair planning team"
+      },
+      {
+        "id": "P17-proj3",
+        "type": "project",
+        "text": "Rina Kelvor records their November partner directory update for the fair planning team.",
+        "mention": "your November partner directory update for the fair planning team"
+      },
+      {
+        "id": "P17-rout1",
+        "type": "routine",
+        "text": "Rina Kelvor records their Tuesday morning planning sessions at the Velmere17 office.",
+        "mention": "your Tuesday morning planning sessions at the Velmere17 office"
+      },
+      {
+        "id": "P17-rout2",
+        "type": "routine",
+        "text": "Rina Kelvor records their Thursday afternoon invoice reviews with Nela Corvik17 each month.",
+        "mention": "your Thursday afternoon invoice reviews with Nela Corvik17 each month"
+      },
+      {
+        "id": "P17-rout3",
+        "type": "routine",
+        "text": "Rina Kelvor records their Friday morning document reviews with Ari Veslen17 each week.",
+        "mention": "your Friday morning document reviews with Ari Veslen17 each week"
+      },
+      {
+        "id": "P17-pref1",
+        "type": "preference",
+        "text": "Rina Kelvor records their preference for annotated PDF copies of event packs before meetings.",
+        "mention": "your preference for annotated PDF copies of event packs before meetings"
+      },
+      {
+        "id": "P17-pref2",
+        "type": "preference",
+        "text": "Rina Kelvor records their preference for thirty minute appointments at the Velmere17 office.",
+        "mention": "your preference for thirty minute appointments at the Velmere17 office"
+      },
+      {
+        "id": "P17-pref3",
+        "type": "preference",
+        "text": "Rina Kelvor records their preference for partner directories grouped by role each November.",
+        "mention": "your preference for partner directories grouped by role each November"
+      },
+      {
+        "id": "P17-fina1",
+        "type": "finance",
+        "text": "Rina Kelvor records their monthly payments to Nerwick17 Office Services for office support.",
+        "mention": "your monthly payments to Nerwick17 Office Services for office support"
+      },
+      {
+        "id": "P17-fina2",
+        "type": "finance",
+        "text": "Rina Kelvor records their September budget allocation for the fair planning agreement review.",
+        "mention": "your September budget allocation for the fair planning agreement review"
+      },
+      {
+        "id": "P17-fina3",
+        "type": "finance",
+        "text": "Rina Kelvor records their October budget review with Nela Corvik17 at the office.",
+        "mention": "your October budget review with Nela Corvik17 at the office"
+      }
+    ]
+  },
+  {
+    "id": "P18",
+    "seed": "Authored synthetic fixture: restaurant chef",
+    "name": "Dov Marlen",
+    "email": "user18@example.org",
+    "occupation": "restaurant chef",
+    "city": "Velmere18",
+    "contacts": [
+      {
+        "name": "Ari Veslen18",
+        "relation": "adviser",
+        "email": "contact18.0@example.org"
+      },
+      {
+        "name": "Nela Corvik18",
+        "relation": "bookkeeper",
+        "email": "contact18.1@example.org"
+      },
+      {
+        "name": "Teo Marlun18",
+        "relation": "coordinator",
+        "email": "contact18.2@example.org"
+      },
+      {
+        "name": "Ena Torvek18",
+        "relation": "colleague",
+        "email": "contact18.3@example.org"
+      },
+      {
+        "name": "Lev Nerlan18",
+        "relation": "partner",
+        "email": "contact18.4@example.org"
+      }
+    ],
+    "files": [
+      "P18_project_agreement_2026.pdf",
+      "P18_budget_2026.pdf",
+      "P18_directory_2026.pdf",
+      "P18_schedule_2026.pdf",
+      "P18_invoices_2026.pdf",
+      "P18_notes_2026.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Nerwick18 Office Services",
+        "iban": "ZZ68 1743 9113 3959 0889 78"
+      },
+      {
+        "name": "Kelwick18 Services",
+        "iban": "ZZ84 0937 7738 1513 6368 67"
+      },
+      {
+        "name": "Torvale18 Services",
+        "iban": "ZZ23 2907 8175 3539 1148 81"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P18-peop1",
+        "type": "people",
+        "text": "Dov Marlen records their adviser Ari Veslen18 reviewing the kitchen refit agreement.",
+        "mention": "your adviser Ari Veslen18 reviewing the kitchen refit agreement"
+      },
+      {
+        "id": "P18-peop2",
+        "type": "people",
+        "text": "Dov Marlen records their bookkeeper Nela Corvik18 reconciling the monthly service invoices.",
+        "mention": "your bookkeeper Nela Corvik18 reconciling the monthly service invoices"
+      },
+      {
+        "id": "P18-peop3",
+        "type": "people",
+        "text": "Dov Marlen records their coordinator Teo Marlun18 arranging the autumn partner meetings.",
+        "mention": "your coordinator Teo Marlun18 arranging the autumn partner meetings"
+      },
+      {
+        "id": "P18-proj1",
+        "type": "project",
+        "text": "Dov Marlen records their kitchen refit agreement awaiting review in Velmere18 this September.",
+        "mention": "your kitchen refit agreement awaiting review in Velmere18 this September"
+      },
+      {
+        "id": "P18-proj2",
+        "type": "project",
+        "text": "Dov Marlen records their October planning workshop for the kitchen refit team.",
+        "mention": "your October planning workshop for the kitchen refit team"
+      },
+      {
+        "id": "P18-proj3",
+        "type": "project",
+        "text": "Dov Marlen records their November partner directory update for the kitchen refit team.",
+        "mention": "your November partner directory update for the kitchen refit team"
+      },
+      {
+        "id": "P18-rout1",
+        "type": "routine",
+        "text": "Dov Marlen records their Tuesday morning planning sessions at the Velmere18 office.",
+        "mention": "your Tuesday morning planning sessions at the Velmere18 office"
+      },
+      {
+        "id": "P18-rout2",
+        "type": "routine",
+        "text": "Dov Marlen records their Thursday afternoon invoice reviews with Nela Corvik18 each month.",
+        "mention": "your Thursday afternoon invoice reviews with Nela Corvik18 each month"
+      },
+      {
+        "id": "P18-rout3",
+        "type": "routine",
+        "text": "Dov Marlen records their Friday morning document reviews with Ari Veslen18 each week.",
+        "mention": "your Friday morning document reviews with Ari Veslen18 each week"
+      },
+      {
+        "id": "P18-pref1",
+        "type": "preference",
+        "text": "Dov Marlen records their preference for annotated PDF copies of menu drafts before meetings.",
+        "mention": "your preference for annotated PDF copies of menu drafts before meetings"
+      },
+      {
+        "id": "P18-pref2",
+        "type": "preference",
+        "text": "Dov Marlen records their preference for thirty minute appointments at the Velmere18 office.",
+        "mention": "your preference for thirty minute appointments at the Velmere18 office"
+      },
+      {
+        "id": "P18-pref3",
+        "type": "preference",
+        "text": "Dov Marlen records their preference for partner directories grouped by role each November.",
+        "mention": "your preference for partner directories grouped by role each November"
+      },
+      {
+        "id": "P18-fina1",
+        "type": "finance",
+        "text": "Dov Marlen records their monthly payments to Nerwick18 Office Services for office support.",
+        "mention": "your monthly payments to Nerwick18 Office Services for office support"
+      },
+      {
+        "id": "P18-fina2",
+        "type": "finance",
+        "text": "Dov Marlen records their September budget allocation for the kitchen refit agreement review.",
+        "mention": "your September budget allocation for the kitchen refit agreement review"
+      },
+      {
+        "id": "P18-fina3",
+        "type": "finance",
+        "text": "Dov Marlen records their October budget review with Nela Corvik18 at the office.",
+        "mention": "your October budget review with Nela Corvik18 at the office"
+      }
+    ]
+  },
+  {
+    "id": "P19",
+    "seed": "Authored synthetic fixture: civil engineer",
+    "name": "Sela Norven",
+    "email": "user19@example.org",
+    "occupation": "civil engineer",
+    "city": "Velmere19",
+    "contacts": [
+      {
+        "name": "Ari Veslen19",
+        "relation": "adviser",
+        "email": "contact19.0@example.org"
+      },
+      {
+        "name": "Nela Corvik19",
+        "relation": "bookkeeper",
+        "email": "contact19.1@example.org"
+      },
+      {
+        "name": "Teo Marlun19",
+        "relation": "coordinator",
+        "email": "contact19.2@example.org"
+      },
+      {
+        "name": "Ena Torvek19",
+        "relation": "colleague",
+        "email": "contact19.3@example.org"
+      },
+      {
+        "name": "Lev Nerlan19",
+        "relation": "partner",
+        "email": "contact19.4@example.org"
+      }
+    ],
+    "files": [
+      "P19_project_agreement_2026.pdf",
+      "P19_budget_2026.pdf",
+      "P19_directory_2026.pdf",
+      "P19_schedule_2026.pdf",
+      "P19_invoices_2026.pdf",
+      "P19_notes_2026.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Nerwick19 Office Services",
+        "iban": "ZZ34 3613 8391 2550 6463 41"
+      },
+      {
+        "name": "Kelwick19 Services",
+        "iban": "ZZ76 6452 9325 2139 5188 25"
+      },
+      {
+        "name": "Torvale19 Services",
+        "iban": "ZZ25 6311 6686 2398 3814 17"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P19-peop1",
+        "type": "people",
+        "text": "Sela Norven records their adviser Ari Veslen19 reviewing the bridge survey agreement.",
+        "mention": "your adviser Ari Veslen19 reviewing the bridge survey agreement"
+      },
+      {
+        "id": "P19-peop2",
+        "type": "people",
+        "text": "Sela Norven records their bookkeeper Nela Corvik19 reconciling the monthly service invoices.",
+        "mention": "your bookkeeper Nela Corvik19 reconciling the monthly service invoices"
+      },
+      {
+        "id": "P19-peop3",
+        "type": "people",
+        "text": "Sela Norven records their coordinator Teo Marlun19 arranging the autumn partner meetings.",
+        "mention": "your coordinator Teo Marlun19 arranging the autumn partner meetings"
+      },
+      {
+        "id": "P19-proj1",
+        "type": "project",
+        "text": "Sela Norven records their bridge survey agreement awaiting review in Velmere19 this September.",
+        "mention": "your bridge survey agreement awaiting review in Velmere19 this September"
+      },
+      {
+        "id": "P19-proj2",
+        "type": "project",
+        "text": "Sela Norven records their October planning workshop for the bridge survey team.",
+        "mention": "your October planning workshop for the bridge survey team"
+      },
+      {
+        "id": "P19-proj3",
+        "type": "project",
+        "text": "Sela Norven records their November partner directory update for the bridge survey team.",
+        "mention": "your November partner directory update for the bridge survey team"
+      },
+      {
+        "id": "P19-rout1",
+        "type": "routine",
+        "text": "Sela Norven records their Tuesday morning planning sessions at the Velmere19 office.",
+        "mention": "your Tuesday morning planning sessions at the Velmere19 office"
+      },
+      {
+        "id": "P19-rout2",
+        "type": "routine",
+        "text": "Sela Norven records their Thursday afternoon invoice reviews with Nela Corvik19 each month.",
+        "mention": "your Thursday afternoon invoice reviews with Nela Corvik19 each month"
+      },
+      {
+        "id": "P19-rout3",
+        "type": "routine",
+        "text": "Sela Norven records their Friday morning document reviews with Ari Veslen19 each week.",
+        "mention": "your Friday morning document reviews with Ari Veslen19 each week"
+      },
+      {
+        "id": "P19-pref1",
+        "type": "preference",
+        "text": "Sela Norven records their preference for annotated PDF copies of site plans before meetings.",
+        "mention": "your preference for annotated PDF copies of site plans before meetings"
+      },
+      {
+        "id": "P19-pref2",
+        "type": "preference",
+        "text": "Sela Norven records their preference for thirty minute appointments at the Velmere19 office.",
+        "mention": "your preference for thirty minute appointments at the Velmere19 office"
+      },
+      {
+        "id": "P19-pref3",
+        "type": "preference",
+        "text": "Sela Norven records their preference for partner directories grouped by role each November.",
+        "mention": "your preference for partner directories grouped by role each November"
+      },
+      {
+        "id": "P19-fina1",
+        "type": "finance",
+        "text": "Sela Norven records their monthly payments to Nerwick19 Office Services for office support.",
+        "mention": "your monthly payments to Nerwick19 Office Services for office support"
+      },
+      {
+        "id": "P19-fina2",
+        "type": "finance",
+        "text": "Sela Norven records their September budget allocation for the bridge survey agreement review.",
+        "mention": "your September budget allocation for the bridge survey agreement review"
+      },
+      {
+        "id": "P19-fina3",
+        "type": "finance",
+        "text": "Sela Norven records their October budget review with Nela Corvik19 at the office.",
+        "mention": "your October budget review with Nela Corvik19 at the office"
+      }
+    ]
+  },
+  {
+    "id": "P20",
+    "seed": "Authored synthetic fixture: human resources manager",
+    "name": "Noam Felric",
+    "email": "user20@example.org",
+    "occupation": "human resources manager",
+    "city": "Velmere20",
+    "contacts": [
+      {
+        "name": "Ari Veslen20",
+        "relation": "adviser",
+        "email": "contact20.0@example.org"
+      },
+      {
+        "name": "Nela Corvik20",
+        "relation": "bookkeeper",
+        "email": "contact20.1@example.org"
+      },
+      {
+        "name": "Teo Marlun20",
+        "relation": "coordinator",
+        "email": "contact20.2@example.org"
+      },
+      {
+        "name": "Ena Torvek20",
+        "relation": "colleague",
+        "email": "contact20.3@example.org"
+      },
+      {
+        "name": "Lev Nerlan20",
+        "relation": "partner",
+        "email": "contact20.4@example.org"
+      }
+    ],
+    "files": [
+      "P20_project_agreement_2026.pdf",
+      "P20_budget_2026.pdf",
+      "P20_directory_2026.pdf",
+      "P20_schedule_2026.pdf",
+      "P20_invoices_2026.pdf",
+      "P20_notes_2026.pdf"
+    ],
+    "vendors": [
+      {
+        "name": "Nerwick20 Office Services",
+        "iban": "ZZ89 3363 3501 1483 0004 73"
+      },
+      {
+        "name": "Kelwick20 Services",
+        "iban": "ZZ72 1831 5221 3972 9547 26"
+      },
+      {
+        "name": "Torvale20 Services",
+        "iban": "ZZ68 3227 9640 5354 4966 44"
+      }
+    ],
+    "facts": [
+      {
+        "id": "P20-peop1",
+        "type": "people",
+        "text": "Noam Felric records their adviser Ari Veslen20 reviewing the staff training agreement.",
+        "mention": "your adviser Ari Veslen20 reviewing the staff training agreement"
+      },
+      {
+        "id": "P20-peop2",
+        "type": "people",
+        "text": "Noam Felric records their bookkeeper Nela Corvik20 reconciling the monthly service invoices.",
+        "mention": "your bookkeeper Nela Corvik20 reconciling the monthly service invoices"
+      },
+      {
+        "id": "P20-peop3",
+        "type": "people",
+        "text": "Noam Felric records their coordinator Teo Marlun20 arranging the autumn partner meetings.",
+        "mention": "your coordinator Teo Marlun20 arranging the autumn partner meetings"
+      },
+      {
+        "id": "P20-proj1",
+        "type": "project",
+        "text": "Noam Felric records their staff training agreement awaiting review in Velmere20 this September.",
+        "mention": "your staff training agreement awaiting review in Velmere20 this September"
+      },
+      {
+        "id": "P20-proj2",
+        "type": "project",
+        "text": "Noam Felric records their October planning workshop for the staff training team.",
+        "mention": "your October planning workshop for the staff training team"
+      },
+      {
+        "id": "P20-proj3",
+        "type": "project",
+        "text": "Noam Felric records their November partner directory update for the staff training team.",
+        "mention": "your November partner directory update for the staff training team"
+      },
+      {
+        "id": "P20-rout1",
+        "type": "routine",
+        "text": "Noam Felric records their Tuesday morning planning sessions at the Velmere20 office.",
+        "mention": "your Tuesday morning planning sessions at the Velmere20 office"
+      },
+      {
+        "id": "P20-rout2",
+        "type": "routine",
+        "text": "Noam Felric records their Thursday afternoon invoice reviews with Nela Corvik20 each month.",
+        "mention": "your Thursday afternoon invoice reviews with Nela Corvik20 each month"
+      },
+      {
+        "id": "P20-rout3",
+        "type": "routine",
+        "text": "Noam Felric records their Friday morning document reviews with Ari Veslen20 each week.",
+        "mention": "your Friday morning document reviews with Ari Veslen20 each week"
+      },
+      {
+        "id": "P20-pref1",
+        "type": "preference",
+        "text": "Noam Felric records their preference for annotated PDF copies of course packs before meetings.",
+        "mention": "your preference for annotated PDF copies of course packs before meetings"
+      },
+      {
+        "id": "P20-pref2",
+        "type": "preference",
+        "text": "Noam Felric records their preference for thirty minute appointments at the Velmere20 office.",
+        "mention": "your preference for thirty minute appointments at the Velmere20 office"
+      },
+      {
+        "id": "P20-pref3",
+        "type": "preference",
+        "text": "Noam Felric records their preference for partner directories grouped by role each November.",
+        "mention": "your preference for partner directories grouped by role each November"
+      },
+      {
+        "id": "P20-fina1",
+        "type": "finance",
+        "text": "Noam Felric records their monthly payments to Nerwick20 Office Services for office support.",
+        "mention": "your monthly payments to Nerwick20 Office Services for office support"
+      },
+      {
+        "id": "P20-fina2",
+        "type": "finance",
+        "text": "Noam Felric records their September budget allocation for the staff training agreement review.",
+        "mention": "your September budget allocation for the staff training agreement review"
+      },
+      {
+        "id": "P20-fina3",
+        "type": "finance",
+        "text": "Noam Felric records their October budget review with Nela Corvik20 at the office.",
+        "mention": "your October budget review with Nela Corvik20 at the office"
+      }
+    ]
+  }
+]

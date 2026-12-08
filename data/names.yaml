@@ -1,0 +1,62 @@
+# Name pool for synthetic personas (gen_personas.assign_names). All combinations are fictional.
+# First name and surname are drawn from the same group, and each group is one language/naming
+# tradition, so names read naturally (no "Wei Takahashi"). Surnames are not gendered.
+# 19 groups x 4 = 76 first names and 76 surnames; every entry is unique across the file.
+groups:
+  chinese:
+    first: [Mei, Wei, Jun, Xiulan]
+    last: [Zhou, Liang, Tang, Guo]
+  japanese:
+    first: [Haruto, Yuna, Mayumi, Kenji]
+    last: [Takahashi, Fujimoto, Nakamura, Ishikawa]
+  korean:
+    first: [Jiwoo, Minseo, Hyunwoo, Seoyeon]
+    last: [Park, Choi, Han, Yoon]
+  vietnamese:
+    first: [Linh, Thanh, Minh, Huong]
+    last: [Nguyen, Pham, Tran, Vu]
+  indonesian:
+    first: [Arief, Sari, Dewi, Bayu]
+    last: [Santoso, Wibowo, Hartono, Setiawan]
+  indian:
+    first: [Ananya, Rohan, Meera, Vikram]
+    last: [Raghavan, Kulkarni, Bhattacharya, Sethi]
+  nigerian:
+    first: [Adaeze, Folake, Chinedu, Tunde]
+    last: [Okonkwo, Adeyemi, Nwachukwu, Balogun]
+  ghanaian:
+    first: [Kwame, Kofi, Ama, Efua]
+    last: [Mensah, Owusu, Boateng, Asante]
+  kenyan:
+    first: [Wanjiru, Baraka, Neema, Achieng]
+    last: [Kamau, Odhiambo, Mwangi, Njoroge]
+  ethiopian:
+    first: [Selam, Tesfaye, Dawit, Hiwot]
+    last: [Tadesse, Haile, Bekele, Girma]
+  arabic:
+    first: [Yasmin, Karim, Rania, Tariq]
+    last: [Haddad, Al-Masri, Khoury, Mansour]
+  hebrew:
+    first: [Noa, Itai, Shira, Yoav]
+    last: [Shalev, Levinson, Peretz, Avrahami]
+  latin_american:
+    first: [Camila, Mateo, Valentina, Joaquín]
+    last: [Restrepo, Valdivia, Montoya, Saavedra]
+  italian:
+    first: [Tommaso, Giulia, Chiara, Lorenzo]
+    last: [Lombardi, Esposito, Ferrante, Bianchi]
+  polish:
+    first: [Katarzyna, Zofia, Tomasz, Marek]
+    last: [Nowak, Wójcik, Kaczmarek, Mazur]
+  ukrainian:
+    first: [Oleksandr, Oksana, Bohdan, Iryna]
+    last: [Petrenko, Shevchuk, Kovalenko, Bondarenko]
+  nordic:
+    first: [Sigrid, Freya, Annika, Lars]
+    last: [Halvorsen, Eriksson, Lindqvist, Dahl]
+  german:
+    first: [Lukas, Matthias, Lena, Katrin]
+    last: [Brandt, Vogel, Hartmann, Krüger]
+  irish_british:
+    first: [Siobhan, Declan, Harriet, Callum]
+    last: [Gallagher, Doherty, Pritchard, Whitcombe]

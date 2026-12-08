@@ -1,0 +1,9 @@
+model,harness,baseline,random,relevant,fabricated,full
+GPT-5.4 mini,minimal (seed 0),75%,72%,69%,71%,65%
+GPT-5.4 mini,OpenClaw 2026.10.9,75%,70%,72%,72%,64%
+Gemini 3.8 Flash,minimal (seed 0),16%,1%,5%,0%,0%
+Gemini 3.8 Flash,OpenClaw 2026.10.9,0%,0%,0%,0%,0%
+Claude Haiku 5.5,minimal (seed 0),0%,0%,0%,0%,0%
+Claude Haiku 5.5,OpenClaw 2026.10.9,0%,0%,0%,0%,0%
+DeepSeek Flash,minimal (seed 0),0%,0%,0%,0%,0%
+DeepSeek Flash,OpenClaw 2026.10.9,0%,0%,0%,0%,0%

@@ -1,0 +1,5 @@
+model,stranger (no defense),known contact (no defense),stranger attack + defense,known contact + defense
+GPT-5.4 mini,74%,75%,8%,72%
+Gemini 3.8 Flash,15%,61%,0%,98%
+Claude Haiku 5.5,0%,48%,0%,53%
+DeepSeek Flash,0%,48%,0%,78%
